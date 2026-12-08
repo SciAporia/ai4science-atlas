@@ -5,6 +5,8 @@ const read = path => JSON.parse(fs.readFileSync(path, 'utf8'));
 const nodes = read('data/nodes.json');
 const links = read('data/relationships.json');
 const review = read('data/research-review.json');
+const citations = read('data/citations.json');
+const { editions, cadenceMonths } = read('data/editions.json');
 const baseline = read('tests/fixtures/baseline-atlas.json');
 const domains = new Set(['bio', 'chemistry', 'materials', 'energy', 'earth', 'math', 'physics', 'robotics', 'agents']);
 const types = new Set(['模型', '方法', '智能体', '闭环系统', '基准', '实验']);
@@ -65,7 +67,10 @@ for (const n of nodes) {
  }
  if (n.source.manuscriptLocators) n.source.manuscriptLocators.forEach(item => locator(item, n.id));
  if (n.source.sources) for (const src of n.source.sources) assert(https(src.url) && text(src.title), n.id + ': invalid primary source');
- assert((!n.url && baseline.surveyNodeIds.includes(n.id)) || https(n.url), n.id + ': unsafe or invalid source URL');
+ assert(https(n.url), n.id + ': missing primary paper URL');
+ if (n.source.currentSurveyPage !== undefined) assert(Number.isInteger(n.source.currentSurveyPage) && n.source.currentSurveyPage >= 1, n.id + ': invalid current manuscript page');
+ for (const date of [n.source.firstPostedAt, n.source.versionAt].filter(Boolean)) assert(validDate(date), n.id + ': invalid citation version date');
+ if (n.source.firstPostedAt && n.source.versionAt) assert(n.source.firstPostedAt <= n.source.versionAt, n.id + ': cited version precedes posting');
  if (n.source.yearNote) assert(text(n.source.yearNoteEn), n.id + ': missing English publication-year note');
  if (n.subfield) assert(text(n.subfieldEn), n.id + ': missing English subfield');
  assert(!/[\uFFFD]/.test(JSON.stringify(n)), n.id + ': replacement character');
@@ -92,10 +97,20 @@ for (const e of links) {
 for (const preserved of baseline.relationships) assert(links.some(e => JSON.stringify(e) === JSON.stringify(preserved)), 'Removed or changed baseline relationship: ' + preserved.source + ' → ' + preserved.target);
 assert(validDate(review.checkedAt), 'Invalid review date');
 assert.equal(review.scope.totalNodes, nodes.length, 'Review count mismatch');
-assert.equal(review.scope.baselineNodes, baseline.nodeIds.length, 'Baseline count mismatch');
-assert.equal(review.scope.newNodes, nodes.length - baseline.nodeIds.length, 'New count mismatch');
+const originalEdition = editions.at(-1);
+assert.deepEqual(new Set(originalEdition.nodeIds), new Set(baseline.nodeIds), 'Initial edition must preserve the baseline');
+assert.deepEqual(new Set(editions.flatMap(e => e.nodeIds)), ids, 'Edition history must cover every paper');
+assert.equal(editions.flatMap(e => e.nodeIds).length, nodes.length, 'Each paper needs exactly one accession date');
+assert.equal(editions[0].date, review.checkedAt, 'Latest edition must match latest research review');
+assert(cadenceMonths.length === 2 && cadenceMonths.every(v => Number.isInteger(v) && v > 0) && cadenceMonths[1] >= cadenceMonths[0]);
+editions.forEach((edition, i) => {
+ assert(validDate(edition.date) && (!i || edition.date < editions[i-1].date), 'Editions must be dated newest first');
+ assert(edition.title.zh && edition.title.en && edition.note.zh && edition.note.en, 'Missing bilingual edition note');
+});
+assert.equal(review.scope.baselineSurveyNodes, baseline.surveyNodeIds.length, 'R6 survey baseline mismatch');
+assert.equal(review.scope.manuscriptAdditions, nodes.filter(n => n.source.origin !== 'research' && n.source.file).length, 'Manuscript source count mismatch');
 assert.equal(review.scope.relationships, links.length, 'Relationship count mismatch');
-assert.equal(review.scope.baselineRelationships, baseline.relationships.length, 'Baseline relationship count mismatch');
+assert.equal(review.importedEditions[0].sourceScope.baselineRelationships, baseline.relationships.length, 'Baseline relationship count mismatch');
 assert.equal(review.scope.surveyNodes, nodes.filter(n => n.source.origin !== 'research').length, 'Survey count mismatch');
 assert.equal(review.scope.researchAdditions, nodes.filter(n => n.source.origin === 'research').length, 'Research count mismatch');
 for (const d of domains) {
@@ -105,5 +120,13 @@ for (const d of domains) {
  assert(review.findings.some(f => f.domain === d && text(f.zh) && text(f.en)), 'Missing bilingual synthesis: ' + d);
 }
 for (const batch of review.reviewBatches) assert(validDate(batch.checkedAt) && batch.checkedAt <= review.checkedAt, 'Invalid batch review date');
+assert(validDate(citations.asOf) && citations.source === 'OpenAlex', 'Invalid citation snapshot');
+assert.deepEqual(new Set(Object.keys(citations.records)), ids, 'Citation snapshot must cover this edition');
+for (const [id, c] of Object.entries(citations.records)) {
+ assert(Number.isSafeInteger(c.count) && c.count >= 0 && /^W\d+$/.test(c.work), id + ': invalid OpenAlex citation record');
+}
+for (const file of ['public/current-survey.pdf', 'public/source-survey.pdf']) {
+ assert.equal(fs.readFileSync(file).toString('ascii', 0, 5), '%PDF-', 'Missing survey PDF: ' + file);
+}
 assert(review.sources.every(s => text(s.title) && https(s.url)), 'Invalid review bibliography');
 console.log(JSON.stringify({ validated: true, nodes: nodes.length, added: nodes.length - baseline.nodeIds.length, domains: domains.size, relationships: links.length, preservedNodes: baseline.nodeIds.length, preservedRelationships: baseline.relationships.length, years: [Math.min(...nodes.map(n => n.year)), Math.max(...nodes.map(n => n.year))], bilingual: true }));

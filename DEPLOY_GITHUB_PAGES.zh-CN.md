@@ -75,6 +75,6 @@ npm run preview
 - **构建失败**：打开 Actions 中失败步骤的日志。确认 `package-lock.json` 已提交、使用 `npm ci`，并先在本地运行 `npm run build`。
 - **部署权限错误**：确认 Pages 来源已选择 GitHub Actions；保留工作流已有的 `pages: write` 与 `id-token: write` 权限，并检查仓库对 Actions 或 `github-pages` 环境的限制。
 - **页面缺少资源或空白**：确认上传的是项目内容而非 ZIP 本身，检查浏览器请求路径，并确认未漏掉 `public/engine/`、`public/fonts/` 或构建输出资源。
-- **出现兼容渲染**：浏览器无法创建 WebGL 上下文时会自动使用 Canvas 三维投影。这不影响时间线、索引和论文详情的使用。当前交付环境的浏览器验证覆盖 Canvas 路径；正式展示前请在目标设备检查 WebGL 画面。
+- **出现兼容渲染**：浏览器无法创建 WebGL 上下文时会自动使用 Canvas 三维投影。这不影响时间线、索引和论文详情的使用。两个渲染器共用三维坐标与生长时序。
 
 每次重新打开或刷新页面均默认 **English + Light**，可在顶部切换中文或暗色模式。

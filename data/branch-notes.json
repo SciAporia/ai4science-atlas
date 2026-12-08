@@ -1,0 +1,47 @@
+[
+  {
+    "domain": "bio",
+    "zh": "一张预测结构能帮助研究者决定下一步测什么。分子能否结合、细胞如何响应，还需要在相应条件下测量。",
+    "en": "A predicted structure can help a scientist choose what to measure next. Binding and cellular responses each need measurements under the relevant conditions."
+  },
+  {
+    "domain": "chemistry",
+    "zh": "有些研究预测反应产物，有些把预测送进实验室，再用实测性质更新模型。沿着后者的记录，可以看到哪一次测量改变了下一轮的选择。",
+    "en": "Some studies predict reaction products. Others run experiments and use measured properties to update the predictor. The experimental record can show which measurement changed the next choice."
+  },
+  {
+    "domain": "materials",
+    "zh": "XCAPE 从粉末衍射数据推测原子排布，新的结构指认仍待复验。SPARC 则用已有测量选择下一次实验，也挑出值得重测的数据。",
+    "en": "XCAPE works back from powder diffraction to candidate atomic arrangements whose new assignments await confirmation. SPARC uses earlier measurements to choose both new experiments and measurements to repeat."
+  },
+  {
+    "domain": "energy",
+    "zh": "一块电池的完整寿命可能要很久才能测出。快充研究用早期循环估计寿命、挑选下一批协议，再用更长的循环测试检验入选方案。",
+    "en": "A full battery lifetime takes time to observe. In fast-charging studies, early cycles helped estimate lifetime and choose the next batch of protocols. Longer cycling tests then assessed the selected protocols."
+  },
+  {
+    "domain": "earth",
+    "zh": "GenCast 生成多条可能的天气轨迹。即使平均误差很小，还要看预报为高风险的事件实际发生了多少次，才能评估它给出的概率。",
+    "en": "GenCast produces several plausible weather trajectories. Average forecast error answers one question. Comparing predicted event probabilities with observed frequencies tests how well the probabilities are calibrated."
+  },
+  {
+    "domain": "math",
+    "zh": "定理演化图用文献中的定理关系提出猜想，再请数学家盲评。另一项程序搜索研究发现，把比较预算从尝试次数换成计算成本，方法排名也会变化。",
+    "en": "The Theorem Evolution Graph builds conjectures from relationships among published theorems, then asks a mathematician to judge them blind. A program-search comparison found that method rankings changed with the unit used to measure cost."
+  },
+  {
+    "domain": "physics",
+    "zh": "SINDy 在研究者给定的候选项中寻找动力学方程。一次拟合能否延续到新的初始条件，要靠另一段轨迹检验。",
+    "en": "SINDy searches a supplied library of terms for a dynamical equation. A trajectory from a fresh initial condition tests how far the fitted equation travels."
+  },
+  {
+    "domain": "robotics",
+    "zh": "ASPIRE 把修复程序的经验存成技能库。在仿真测试中，冻结来自 90 项任务的经验后，未见任务的平均成功率为 30.5%，空库时为 4.7%。",
+    "en": "ASPIRE records repairs to robot programs in a skill library. In simulation, mean success on unseen tasks was 30.5% with the frozen library from 90 tasks and 4.7% with an empty library."
+  },
+  {
+    "domain": "agents",
+    "zh": "AIDE² 让两个版本从同一起点改进研究程序，每组运行三次，仍难判定哪个改进器更好。EvidenceTree 让读者追溯每项主张何时登记、之后见到了哪些验证结果。",
+    "en": "AIDE² compared two improvers from the same starting researcher. Three runs per arm left their relative performance unresolved. EvidenceTree records when each claim was registered and which confirmation results followed."
+  }
+]

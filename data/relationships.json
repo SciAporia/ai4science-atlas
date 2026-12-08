@@ -396,6 +396,105 @@
     "reasonEn": "Connects cross-embodiment data infrastructure with an open generalist policy trained on its trajectories to explain data reuse."
   },
   {
+    "source": "alphaevolve",
+    "target": "search-economics",
+    "type": "thematic",
+    "label": "搜索成本",
+    "labelEn": "Search cost",
+    "reason": "阅读演化搜索的结果时，可对照预算计量单位如何影响排名。",
+    "reasonEn": "The budget study provides context for interpreting reported gains from evolutionary program search."
+  },
+  {
+    "source": "ai-scientist",
+    "target": "evidence-tree",
+    "type": "thematic",
+    "label": "实验确认",
+    "labelEn": "Confirmation",
+    "reason": "从自动生成实验的流程，追踪确认数据何时首次对智能体开放。",
+    "reasonEn": "These works invite comparison of experiment generation and the timing of access to confirmation data."
+  },
+  {
+    "source": "mattergen",
+    "target": "xcape",
+    "type": "thematic",
+    "label": "晶体候选与测量",
+    "labelEn": "Structures and measurements",
+    "reason": "生成结构与从衍射测量反演结构，需要不同的物理证据。",
+    "reasonEn": "Generating a crystal and inferring one from diffraction call for different kinds of physical validation."
+  },
+  {
+    "source": "alphaproof",
+    "target": "theorem-evolution-graph",
+    "type": "thematic",
+    "label": "猜想与证明",
+    "labelEn": "Conjectures and proofs",
+    "reason": "可以分别观察数学家如何选择问题，以及证明检查器如何核验命题。",
+    "reasonEn": "Expert preferences about conjectures and formal checking of proofs evaluate different mathematical outcomes."
+  },
+  {
+    "source": "cameo",
+    "target": "sparc",
+    "type": "thematic",
+    "label": "自适应选点",
+    "labelEn": "Adaptive experiments",
+    "reason": "两项材料实验都依赖过去的测量选择下一次观测。",
+    "reasonEn": "Both materials campaigns use prior measurements to decide what to measure next."
+  },
+  {
+    "source": "dgm",
+    "target": "aide-squared",
+    "type": "thematic",
+    "label": "改进器的比较",
+    "labelEn": "Comparing improvers",
+    "reason": "两项工作都保留智能体的代码修改，AIDE² 进一步比较不同版本作为改进器的能力。",
+    "reasonEn": "Both retain edits to agent code. AIDE² also tests versions in the role of the improver."
+  },
+  {
+    "source": "robocat",
+    "target": "aspire",
+    "type": "thematic",
+    "label": "跨任务保留",
+    "labelEn": "Transfer across tasks",
+    "reason": "比较参数更新与可检索的修复说明分别给新任务带来了什么。",
+    "reasonEn": "Compare what carries into a new task through updated parameters and through retrieved repair instructions."
+  },
+  {
+    "source": "aide-squared",
+    "target": "organon",
+    "type": "thematic",
+    "label": "改进器与运行轨迹",
+    "labelEn": "Improver comparisons and run logs",
+    "reason": "AIDE² 从共同起点比较两个改进器。Organon 的运行日志则记录一条规则如何进入后续搜索。",
+    "reasonEn": "AIDE² compares two improvers from a common start. The Organon trace follows a particular rule into subsequent search."
+  },
+  {
+    "source": "adaptive-auv",
+    "target": "ocean-adaptive-sampling",
+    "type": "thematic",
+    "label": "观测点的选择",
+    "labelEn": "Choosing where to sample",
+    "reason": "一项研究记录了海上试验，另一项用区域再分析模拟多种采样路线。两种环境可检验选点策略的不同条件。",
+    "reasonEn": "A field deployment and a regional reanalysis simulation examine sampling decisions under different observation conditions."
+  },
+  {
+    "source": "sindy",
+    "target": "ai-newton",
+    "type": "thematic",
+    "label": "动力学关系的复用",
+    "labelEn": "Reusing dynamical relations",
+    "reason": "SINDy 从给定的候选项中识别动力学。AI-Newton 还会把一个实验中建立的概念带进另一个实验。",
+    "reasonEn": "SINDy identifies dynamics from supplied terms. AI-Newton also carries concepts from one simulated experiment into another."
+  },
+  {
+    "source": "chemos",
+    "target": "color-formulation-testbed",
+    "type": "thematic",
+    "label": "实物闭环",
+    "labelEn": "Physical experiment loops",
+    "reason": "两项工作把测量交回选点程序。配色平台还在同一设备上比较了两种选点规则。",
+    "reasonEn": "Both feed physical measurements back into experiment selection. The color testbed also compares two selection rules on the same apparatus."
+  },
+  {
     "source": "behler-parrinello",
     "target": "gap2010",
     "type": "thematic",

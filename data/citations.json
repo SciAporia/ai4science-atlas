@@ -1,0 +1,1106 @@
+{
+  "source": "OpenAlex",
+  "asOf": "2026-12-08",
+  "records": {
+    "a-lab": {
+      "count": 1748,
+      "work": "W4389132715"
+    },
+    "aardvark": {
+      "count": 329,
+      "work": "W4408657432"
+    },
+    "abaucin2023": {
+      "count": 488,
+      "work": "W4378212018"
+    },
+    "ace2019": {
+      "count": 1367,
+      "work": "W2910857709"
+    },
+    "ada-lab": {
+      "count": 1093,
+      "work": "W2950629258"
+    },
+    "adaptive-auv": {
+      "count": 11,
+      "work": "W4390945566"
+    },
+    "admet-evo": {
+      "count": 2,
+      "work": "W7212263847"
+    },
+    "agent-laboratory": {
+      "count": 472,
+      "work": "W4406231153"
+    },
+    "agentrxiv2025": {
+      "count": 2,
+      "work": "W7126046125"
+    },
+    "ai-co-scientist": {
+      "count": 1367,
+      "work": "W4416043407"
+    },
+    "ai-feynman": {
+      "count": 1862,
+      "work": "W2947630964"
+    },
+    "ai-newton": {
+      "count": 19,
+      "work": "W4417233420"
+    },
+    "ai-physicist": {
+      "count": 165,
+      "work": "W2896377340"
+    },
+    "ai-scientist": {
+      "count": 2105,
+      "work": "W4402952666"
+    },
+    "ai-scientist-v2": {
+      "count": 783,
+      "work": "W4414827381"
+    },
+    "aide-squared": {
+      "count": 50,
+      "work": "W7214127912"
+    },
+    "alignn": {
+      "count": 1115,
+      "work": "W3212512279"
+    },
+    "aloha": {
+      "count": 3500,
+      "work": "W4385430674"
+    },
+    "aloha-unleashed2024": {
+      "count": 251,
+      "work": "W4403579180"
+    },
+    "alphadev": {
+      "count": 419,
+      "work": "W4379739787"
+    },
+    "alphaevolve": {
+      "count": 1862,
+      "work": "W4415108068"
+    },
+    "alphafold1": {
+      "count": 4105,
+      "work": "W2999044305"
+    },
+    "alphafold2": {
+      "count": 52330,
+      "work": "W3177828909"
+    },
+    "alphafold3": {
+      "count": 20321,
+      "work": "W4396721167"
+    },
+    "alphageometry": {
+      "count": 1220,
+      "work": "W4390940921"
+    },
+    "alphageometry2": {
+      "count": 136,
+      "work": "W4407244513"
+    },
+    "alphaproof": {
+      "count": 397,
+      "work": "W4416186944"
+    },
+    "alphatensor": {
+      "count": 1062,
+      "work": "W4302010773"
+    },
+    "alsing2019delfi": {
+      "count": 395,
+      "work": "W2959696098"
+    },
+    "ani2017": {
+      "count": 2318,
+      "work": "W2541404351"
+    },
+    "aspire": {
+      "count": 215,
+      "work": "W7167029019"
+    },
+    "aurora": {
+      "count": 951,
+      "work": "W4410551352"
+    },
+    "autort": {
+      "count": 200,
+      "work": "W4391212790"
+    },
+    "basenji2018": {
+      "count": 638,
+      "work": "W2952239877"
+    },
+    "battery-lifetime": {
+      "count": 3859,
+      "work": "W2924382816"
+    },
+    "battery-optimization": {
+      "count": 1420,
+      "work": "W3007217854"
+    },
+    "bayesian-reaction-optimization": {
+      "count": 1407,
+      "work": "W3128474010"
+    },
+    "behler-parrinello": {
+      "count": 6150,
+      "work": "W2025444507"
+    },
+    "biodiscoveryagent": {
+      "count": 138,
+      "work": "W4399151368"
+    },
+    "bioexp_alphagenome2026": {
+      "count": 757,
+      "work": "W7125967877"
+    },
+    "bioexp_alphamissense2023": {
+      "count": 2610,
+      "work": "W4386861232"
+    },
+    "bioexp_art2020": {
+      "count": 364,
+      "work": "W2990956831"
+    },
+    "bioexp_bioautomata2019": {
+      "count": 247,
+      "work": "W2986937238"
+    },
+    "bioexp_cell2location2022": {
+      "count": 1559,
+      "work": "W4205817967"
+    },
+    "bioexp_cpa2023": {
+      "count": 614,
+      "work": "W4375955255"
+    },
+    "bioexp_scarches2022": {
+      "count": 752,
+      "work": "W3196650609"
+    },
+    "bioexp_scvi2018": {
+      "count": 3203,
+      "work": "W2901677030"
+    },
+    "bioexp_totalvi2021": {
+      "count": 724,
+      "work": "W3129866267"
+    },
+    "biomni": {
+      "count": 396,
+      "work": "W7167845123"
+    },
+    "boltz2": {
+      "count": 1469,
+      "work": "W4411463597"
+    },
+    "brehmer2018eft": {
+      "count": 249,
+      "work": "W2798398359"
+    },
+    "brehmer2020mining": {
+      "count": 270,
+      "work": "W3006943238"
+    },
+    "cameo": {
+      "count": 741,
+      "work": "W3034954837"
+    },
+    "cdvae2022": {
+      "count": 679,
+      "work": "W3207367439"
+    },
+    "cgcnn": {
+      "count": 3677,
+      "work": "W2766856748"
+    },
+    "chemberta2": {
+      "count": 637,
+      "work": "W4297632148"
+    },
+    "chemberta2020": {
+      "count": 1622,
+      "work": "W3093934881"
+    },
+    "chemcrow": {
+      "count": 2554,
+      "work": "W4396723768"
+    },
+    "chemos": {
+      "count": 195,
+      "work": "W3016862866"
+    },
+    "chempiler": {
+      "count": 744,
+      "work": "W2902762889"
+    },
+    "chemprop2019": {
+      "count": 2696,
+      "work": "W2966357564"
+    },
+    "chgnet": {
+      "count": 1706,
+      "work": "W4386740800"
+    },
+    "climax": {
+      "count": 901,
+      "work": "W4318225439"
+    },
+    "clio": {
+      "count": 290,
+      "work": "W4297324421"
+    },
+    "color-formulation-testbed": {
+      "count": 2,
+      "work": "W7225733447"
+    },
+    "coscientist": {
+      "count": 2875,
+      "work": "W4389991792"
+    },
+    "crabnet2021": {
+      "count": 359,
+      "work": "W3116783766"
+    },
+    "dax2021dingo": {
+      "count": 462,
+      "work": "W3176256066"
+    },
+    "deep-potential": {
+      "count": 2780,
+      "work": "W2742127985"
+    },
+    "deepbind2015": {
+      "count": 3287,
+      "work": "W1019830208"
+    },
+    "deepdta2018": {
+      "count": 2078,
+      "work": "W2785947426"
+    },
+    "deepmath": {
+      "count": 260,
+      "work": "W2962905782"
+    },
+    "deeponet": {
+      "count": 7279,
+      "work": "W2979786244"
+    },
+    "deeppurpose2020": {
+      "count": 650,
+      "work": "W3109916301"
+    },
+    "deepsea2015": {
+      "count": 2758,
+      "work": "W2198606573"
+    },
+    "deepseek-prover": {
+      "count": 343,
+      "work": "W4398796786"
+    },
+    "deepseek-prover-v2": {
+      "count": 441,
+      "work": "W4417525574"
+    },
+    "deepvariant2018": {
+      "count": 2128,
+      "work": "W2889664156"
+    },
+    "dgm": {
+      "count": 551,
+      "work": "W4412505633"
+    },
+    "diffcsp": {
+      "count": 375,
+      "work": "W7133199041"
+    },
+    "diffdock2023": {
+      "count": 1142,
+      "work": "W4302307901"
+    },
+    "diffusion-policy2023": {
+      "count": 2946,
+      "work": "W4385403811"
+    },
+    "dimenet2020": {
+      "count": 1240,
+      "work": "W4287828570"
+    },
+    "discovery-learning-battery": {
+      "count": 64,
+      "work": "W7127646729"
+    },
+    "discoveryworld2024": {
+      "count": 199,
+      "work": "W4415798813"
+    },
+    "dnabert2021": {
+      "count": 1836,
+      "work": "W3127238141"
+    },
+    "dp32024": {
+      "count": 1205,
+      "work": "W4402354045"
+    },
+    "dreureka": {
+      "count": 180,
+      "work": "W4402354036"
+    },
+    "dtnn2017": {
+      "count": 1685,
+      "work": "W2527189750"
+    },
+    "earthexp_climatenet2021": {
+      "count": 145,
+      "work": "W3015232219"
+    },
+    "earthexp_climsim2023": {
+      "count": 87,
+      "work": "W7133212227"
+    },
+    "earthexp_croma2023": {
+      "count": 346,
+      "work": "W7133192139"
+    },
+    "earthexp_dgmr2021": {
+      "count": 1596,
+      "work": "W3202525453"
+    },
+    "earthexp_fengwu2023": {
+      "count": 493,
+      "work": "W4362706666"
+    },
+    "earthexp_ham2019": {
+      "count": 1552,
+      "work": "W2973731563"
+    },
+    "earthexp_kratzert2018": {
+      "count": 2677,
+      "work": "W2800819102"
+    },
+    "earthexp_metnet2020": {
+      "count": 600,
+      "work": "W3013229294"
+    },
+    "earthexp_nearing2024": {
+      "count": 721,
+      "work": "W4392984771"
+    },
+    "earthexp_nowcastnet2023": {
+      "count": 764,
+      "work": "W4383197616"
+    },
+    "earthexp_prithvi2023": {
+      "count": 497,
+      "work": "W4395055639"
+    },
+    "earthexp_rasp2018": {
+      "count": 1303,
+      "work": "W2808559252"
+    },
+    "earthexp_satmae2022": {
+      "count": 991,
+      "work": "W7133201458"
+    },
+    "earthexp_weatherbench2020": {
+      "count": 1040,
+      "work": "W3003709258"
+    },
+    "earthexp_weatherbench2024": {
+      "count": 678,
+      "work": "W4399779937"
+    },
+    "earthexp_weyn2019": {
+      "count": 460,
+      "work": "W2963973018"
+    },
+    "earthexp_xihe2024": {
+      "count": 134,
+      "work": "W4391621871"
+    },
+    "earthformer": {
+      "count": 286,
+      "work": "W7133213766"
+    },
+    "edm2022": {
+      "count": 1220,
+      "work": "W4226070784"
+    },
+    "energyexp_batteryml2024": {
+      "count": 54,
+      "work": "W4387929353"
+    },
+    "energyexp_beep2020": {
+      "count": 73,
+      "work": "W3024813357"
+    },
+    "energyexp_deepopf2019": {
+      "count": 136,
+      "work": "W2990090413"
+    },
+    "energyexp_dong2021": {
+      "count": 137,
+      "work": "W3155729732"
+    },
+    "energyexp_eis2020": {
+      "count": 981,
+      "work": "W3010408268"
+    },
+    "energyexp_gasper2021": {
+      "count": 92,
+      "work": "W3127817972"
+    },
+    "energyexp_katesharbeck2019": {
+      "count": 470,
+      "work": "W2937394206"
+    },
+    "energyexp_l2rpn2020": {
+      "count": 131,
+      "work": "W2993803397"
+    },
+    "energyexp_mole2026": {
+      "count": 12,
+      "work": "W4414685236"
+    },
+    "energyexp_richardson2017": {
+      "count": 844,
+      "work": "W2612210564"
+    },
+    "energyexp_richardson2019": {
+      "count": 255,
+      "work": "W2883515020"
+    },
+    "energyexp_roman2021": {
+      "count": 794,
+      "work": "W3126452185"
+    },
+    "energyexp_venzke2020": {
+      "count": 113,
+      "work": "W3036261284"
+    },
+    "enformer": {
+      "count": 1862,
+      "work": "W3203588026"
+    },
+    "enpire": {
+      "count": 130,
+      "work": "W7165356838"
+    },
+    "equibind2022": {
+      "count": 427,
+      "work": "W4221147818"
+    },
+    "esm3": {
+      "count": 1530,
+      "work": "W4406440058"
+    },
+    "esmfold": {
+      "count": 7851,
+      "work": "W4327550249"
+    },
+    "eureka": {
+      "count": 1140,
+      "work": "W4387839203"
+    },
+    "eve": {
+      "count": 222,
+      "work": "W2112724747"
+    },
+    "evidence-tree": {
+      "count": 0,
+      "work": "W7242346376"
+    },
+    "evo1": {
+      "count": 953,
+      "work": "W4404349982"
+    },
+    "evo2": {
+      "count": 761,
+      "work": "W7133517058"
+    },
+    "ext_carleo2017": {
+      "count": 3254,
+      "work": "W2419175238"
+    },
+    "ext_cranmer2020lnn": {
+      "count": 752,
+      "work": "W3012294986"
+    },
+    "ext_deepseekmath2024": {
+      "count": 14009,
+      "work": "W4391631327"
+    },
+    "ext_gauthier2017tactictoe": {
+      "count": 89,
+      "work": "W2795608066"
+    },
+    "ext_gptf2020": {
+      "count": 605,
+      "work": "W3083835029"
+    },
+    "ext_hermann2020paulinet": {
+      "count": 877,
+      "work": "W2973805762"
+    },
+    "ext_holist2019": {
+      "count": 182,
+      "work": "W2946011656"
+    },
+    "ext_holstep2017": {
+      "count": 102,
+      "work": "W2593925740"
+    },
+    "ext_lagaris1998": {
+      "count": 3677,
+      "work": "W2158985775"
+    },
+    "ext_math2021": {
+      "count": 8281,
+      "work": "W3134642945"
+    },
+    "ext_pfaff2021meshgraphnets": {
+      "count": 1929,
+      "work": "W3092228416"
+    },
+    "ext_pfau2020ferminet": {
+      "count": 903,
+      "work": "W2972153210"
+    },
+    "ext_polu2023curriculum": {
+      "count": 271,
+      "work": "W4226243662"
+    },
+    "ext_raonic2023cno": {
+      "count": 404,
+      "work": "W7133192037"
+    },
+    "fno": {
+      "count": 7029,
+      "work": "W3118310857"
+    },
+    "fourcastnet": {
+      "count": 1987,
+      "work": "W4225906496"
+    },
+    "funsearch": {
+      "count": 2506,
+      "work": "W4389727268"
+    },
+    "fuxi": {
+      "count": 814,
+      "work": "W4388728292"
+    },
+    "gap2010": {
+      "count": 3806,
+      "work": "W2083415705"
+    },
+    "gencast": {
+      "count": 1521,
+      "work": "W4405031167"
+    },
+    "geneformer": {
+      "count": 1841,
+      "work": "W4378838672"
+    },
+    "gentrl": {
+      "count": 2048,
+      "work": "W2971690404"
+    },
+    "geodiff2022": {
+      "count": 901,
+      "work": "W4221149941"
+    },
+    "gnome": {
+      "count": 2564,
+      "work": "W4389132751"
+    },
+    "gns": {
+      "count": 1368,
+      "work": "W3034655405"
+    },
+    "granda": {
+      "count": 869,
+      "work": "W2830440988"
+    },
+    "graphaf": {
+      "count": 688,
+      "work": "W2994860160"
+    },
+    "graphcast": {
+      "count": 3484,
+      "work": "W4388654737"
+    },
+    "greydanus2019hamiltonian": {
+      "count": 726,
+      "work": "W2948680363"
+    },
+    "groot-n12025": {
+      "count": 2227,
+      "work": "W4414901575"
+    },
+    "grover2020": {
+      "count": 1335,
+      "work": "W3101620381"
+    },
+    "guacamol": {
+      "count": 1379,
+      "work": "W2900694120"
+    },
+    "hezaveh2017lenses": {
+      "count": 334,
+      "work": "W2750586355"
+    },
+    "jtvae2018": {
+      "count": 2174,
+      "work": "W2786722833"
+    },
+    "koscher": {
+      "count": 216,
+      "work": "W4390090299"
+    },
+    "kosmos": {
+      "count": 261,
+      "work": "W4416437085"
+    },
+    "labbench2024": {
+      "count": 321,
+      "work": "W4402345509"
+    },
+    "lean-copilot": {
+      "count": 164,
+      "work": "W4395021983"
+    },
+    "leandojo": {
+      "count": 816,
+      "work": "W7133195287"
+    },
+    "m3gnet": {
+      "count": 1582,
+      "work": "W4310135808"
+    },
+    "mace": {
+      "count": 1905,
+      "work": "W7133185931"
+    },
+    "mat2vec2019": {
+      "count": 1458,
+      "work": "W2953641512"
+    },
+    "matbench2020": {
+      "count": 785,
+      "work": "W3023937119"
+    },
+    "materials-project2013": {
+      "count": 14610,
+      "work": "W1992985800"
+    },
+    "math_aletheia": {
+      "count": 110,
+      "work": "W7128717362"
+    },
+    "math_autoformal": {
+      "count": 423,
+      "work": "W7133220347"
+    },
+    "math_firstproof_challenge": {
+      "count": 73,
+      "work": "W7127982409"
+    },
+    "math_lean4": {
+      "count": 1630,
+      "work": "W3178506813"
+    },
+    "math_lego": {
+      "count": 195,
+      "work": "W4387323780"
+    },
+    "math_libraryaudit": {
+      "count": 4,
+      "work": "W7140121850"
+    },
+    "math_mathlib": {
+      "count": 1163,
+      "work": "W2981188613"
+    },
+    "math_minif2f": {
+      "count": 529,
+      "work": "W3197040007"
+    },
+    "math_stp": {
+      "count": 135,
+      "work": "W4407123339"
+    },
+    "matminer2018": {
+      "count": 1357,
+      "work": "W2804431384"
+    },
+    "mattergen": {
+      "count": 1311,
+      "work": "W4406472463"
+    },
+    "mattersim": {
+      "count": 672,
+      "work": "W4396816788"
+    },
+    "megnet": {
+      "count": 1963,
+      "work": "W2949095042"
+    },
+    "melvin": {
+      "count": 296,
+      "work": "W2244690429"
+    },
+    "mlagentbench2023": {
+      "count": 642,
+      "work": "W4387432648"
+    },
+    "mlebench2024": {
+      "count": 812,
+      "work": "W4403345800"
+    },
+    "mobile-aloha2024": {
+      "count": 928,
+      "work": "W4390635563"
+    },
+    "mobile-chemist": {
+      "count": 2037,
+      "work": "W3042021489"
+    },
+    "modnet2021": {
+      "count": 178,
+      "work": "W3169577313"
+    },
+    "molbert2020": {
+      "count": 324,
+      "work": "W3109892317"
+    },
+    "molclr2022": {
+      "count": 1282,
+      "work": "W4214868967"
+    },
+    "molecular-transformer": {
+      "count": 1479,
+      "work": "W2947423323"
+    },
+    "molecularvae2018": {
+      "count": 4677,
+      "work": "W2529996553"
+    },
+    "moleculenet": {
+      "count": 4796,
+      "work": "W2594183968"
+    },
+    "molgan2018": {
+      "count": 1484,
+      "work": "W2806351858"
+    },
+    "molrsi": {
+      "count": 2,
+      "work": "W7224803395"
+    },
+    "mpnn": {
+      "count": 11851,
+      "work": "W2606780347"
+    },
+    "mtp2016": {
+      "count": 1924,
+      "work": "W2197007850"
+    },
+    "nequip": {
+      "count": 3319,
+      "work": "W4225405705"
+    },
+    "neural-fingerprints": {
+      "count": 1285,
+      "work": "W7237385227"
+    },
+    "neural-retrosynthesis": {
+      "count": 2318,
+      "work": "W2747592475"
+    },
+    "neuralgcm": {
+      "count": 1114,
+      "work": "W4400880443"
+    },
+    "oc20": {
+      "count": 1186,
+      "work": "W3093999435"
+    },
+    "oc22": {
+      "count": 530,
+      "work": "W4321085451"
+    },
+    "ocean-adaptive-sampling": {
+      "count": 0,
+      "work": "W7225338720"
+    },
+    "octo": {
+      "count": 1882,
+      "work": "W4398192846"
+    },
+    "ohana2024well": {
+      "count": 272,
+      "work": "W4415797834"
+    },
+    "omat242024": {
+      "count": 628,
+      "work": "W7163178478"
+    },
+    "open-x-embodiment": {
+      "count": 1310,
+      "work": "W4387764390"
+    },
+    "openfold": {
+      "count": 640,
+      "work": "W4396895148"
+    },
+    "openvla2024": {
+      "count": 5616,
+      "work": "W4399695759"
+    },
+    "orb2024": {
+      "count": 321,
+      "work": "W4404342379"
+    },
+    "organon": {
+      "count": 1,
+      "work": "W7223896750"
+    },
+    "palm-e2023": {
+      "count": 4502,
+      "work": "W4323572061"
+    },
+    "pangu-weather": {
+      "count": 3173,
+      "work": "W4383218913"
+    },
+    "paperqa": {
+      "count": 410,
+      "work": "W4389761608"
+    },
+    "paperqa2": {
+      "count": 328,
+      "work": "W4403795293"
+    },
+    "pdebench": {
+      "count": 759,
+      "work": "W7133228395"
+    },
+    "peract2022": {
+      "count": 973,
+      "work": "W4297812239"
+    },
+    "physnet2019": {
+      "count": 1391,
+      "work": "W2923693308"
+    },
+    "pi0": {
+      "count": 4342,
+      "work": "W4414079054"
+    },
+    "pi052025": {
+      "count": 2731,
+      "work": "W4414674749"
+    },
+    "pinn": {
+      "count": 29545,
+      "work": "W2899283552"
+    },
+    "progen": {
+      "count": 1488,
+      "work": "W4318071656"
+    },
+    "proteinmpnn": {
+      "count": 2979,
+      "work": "W4296032638"
+    },
+    "pytheus": {
+      "count": 58,
+      "work": "W4389625446"
+    },
+    "rabault2019flow": {
+      "count": 697,
+      "work": "W2888317899"
+    },
+    "reflexion": {
+      "count": 10625,
+      "work": "W7133222210"
+    },
+    "reinvent": {
+      "count": 1757,
+      "work": "W2610148085"
+    },
+    "researchagent": {
+      "count": 530,
+      "work": "W4411120082"
+    },
+    "rfdiffusion": {
+      "count": 3607,
+      "work": "W4383957026"
+    },
+    "robin": {
+      "count": 539,
+      "work": "W7161734976"
+    },
+    "robocat": {
+      "count": 360,
+      "work": "W4381586832"
+    },
+    "robot-scientist": {
+      "count": 970,
+      "work": "W2114804859"
+    },
+    "robot-scientist-2004": {
+      "count": 836,
+      "work": "W2136636278"
+    },
+    "roost2020": {
+      "count": 528,
+      "work": "W2978707075"
+    },
+    "rosettafold": {
+      "count": 6336,
+      "work": "W3186179742"
+    },
+    "rt1": {
+      "count": 3778,
+      "work": "W4385430679"
+    },
+    "rt2": {
+      "count": 4262,
+      "work": "W4385473486"
+    },
+    "rudy2017pde": {
+      "count": 2201,
+      "work": "W2525748878"
+    },
+    "rxnmapper2021": {
+      "count": 387,
+      "work": "W3146384714"
+    },
+    "saycan2022": {
+      "count": 4210,
+      "work": "W4224912544"
+    },
+    "scfoundation": {
+      "count": 1029,
+      "work": "W4399387478"
+    },
+    "scgen": {
+      "count": 966,
+      "work": "W2965552103"
+    },
+    "scgpt": {
+      "count": 2227,
+      "work": "W4392168151"
+    },
+    "schnet": {
+      "count": 1535,
+      "work": "W2726670313"
+    },
+    "sciagents2024": {
+      "count": 564,
+      "work": "W4405599065"
+    },
+    "scienceagentbench2024": {
+      "count": 517,
+      "work": "W4403324055"
+    },
+    "sciencebuddy": {
+      "count": 18,
+      "work": "W7213419297"
+    },
+    "scienceworld2022": {
+      "count": 580,
+      "work": "W4221161476"
+    },
+    "search-economics": {
+      "count": 0,
+      "work": "W7242542637"
+    },
+    "seo2024tearing": {
+      "count": 256,
+      "work": "W4392015292"
+    },
+    "sevennet2024": {
+      "count": 446,
+      "work": "W4391631778"
+    },
+    "sindy": {
+      "count": 6980,
+      "work": "W2239232218"
+    },
+    "snap2015": {
+      "count": 1360,
+      "work": "W26088913"
+    },
+    "sparc": {
+      "count": 0,
+      "work": "W7235342964"
+    },
+    "stella": {
+      "count": 20,
+      "work": "W4412054027"
+    },
+    "stokes2020": {
+      "count": 3238,
+      "work": "W3007309629"
+    },
+    "stop": {
+      "count": 320,
+      "work": "W4387389783"
+    },
+    "tcv": {
+      "count": 1424,
+      "work": "W4213377513"
+    },
+    "theorem-evolution-graph": {
+      "count": 0,
+      "work": "W7235719931"
+    },
+    "timesfm": {
+      "count": 1291,
+      "work": "W4387796530"
+    },
+    "unimat2023": {
+      "count": 138,
+      "work": "W4388787339"
+    },
+    "unimol": {
+      "count": 930,
+      "work": "W4323304388"
+    },
+    "virtual-lab": {
+      "count": 622,
+      "work": "W4412709685"
+    },
+    "voyager": {
+      "count": 4519,
+      "work": "W4378505261"
+    },
+    "wang2017hamiltonian": {
+      "count": 342,
+      "work": "W2597208492"
+    },
+    "wiebe2014hamiltonian": {
+      "count": 114,
+      "work": "W1987915183"
+    },
+    "windfm": {
+      "count": 10,
+      "work": "W4415055516"
+    },
+    "xcape": {
+      "count": 0,
+      "work": "W7236585108"
+    }
+  }
+}

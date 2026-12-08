@@ -1,74 +1,72 @@
 {
-  "checkedAt": "2026-11-13",
+  "checkedAt": "2026-12-07",
   "scope": {
     "surveyNodes": 83,
-    "researchAdditions": 181,
-    "totalNodes": 264,
-    "baselineNodes": 130,
-    "newNodes": 134,
-    "baselineSurveyNodes": 52,
+    "researchAdditions": 192,
     "domains": 9,
     "coverage": "1998–2026",
     "exhaustive": false,
+    "totalNodes": 275,
+    "baselineSurveyNodes": 52,
+    "manuscriptAdditions": 31,
+    "relationships": 114,
     "domainCounts": {
       "bio": 43,
-      "chemistry": 37,
-      "materials": 31,
+      "chemistry": 38,
+      "materials": 33,
       "energy": 23,
-      "earth": 28,
-      "math": 27,
-      "physics": 30,
-      "robotics": 24,
-      "agents": 21
-    },
-    "relationships": 103,
-    "baselineRelationships": 44
+      "earth": 29,
+      "math": 29,
+      "physics": 31,
+      "robotics": 25,
+      "agents": 24
+    }
   },
   "findings": [
     {
       "domain": "bio",
-      "zh": "分支现覆盖核酸结合与变异预测、单细胞与空间组学、蛋白设计、分子对接以及抗生素实验发现；预测输出、结合姿态与实测活性仍作为不同终点呈现。",
-      "en": "The branch now spans nucleic-acid binding and variants, single-cell and spatial omics, protein design, docking and experimentally tested antibiotics. Predictions, binding poses and measured activity remain distinct endpoints."
+      "zh": "蛋白质分支应分别展示结构预测、序列设计、多模态生成与亲和力建模；这些工作具有不同的实验终点，不能用单一成功标签替代。",
+      "en": "Protein prediction, sequence design, multimodal generation and affinity modeling have different scientific endpoints and should remain distinguishable."
     },
     {
       "domain": "chemistry",
-      "zh": "分支补足分子图消息传递、神经势、语言与对比预训练、原子映射、潜在空间生成及三维扩散；结构有效性、性质预测、合成可行性与实验效用分别解释。",
-      "en": "Coverage adds graph message passing, neural potentials, language and contrastive pretraining, atom mapping, latent generation and 3D diffusion. Structural validity, predicted properties, synthesis feasibility and experimental utility are explained separately."
+      "zh": "化学分支可串联分子表示、统一评测、反应预测、逆合成、目标生成与实验编排，同时保留不同方法之间的并行发展。",
+      "en": "Chemistry can connect representations, evaluation, reactions, retrosynthesis, generation and orchestration while preserving parallel methodological paths."
     },
     {
       "domain": "materials",
-      "zh": "新增高斯近似势、矩张量势、原子团簇展开、材料数据工具、组成表征与生成模型，连接低数据方法、可复用数据基础设施及大规模原子势。",
-      "en": "Gaussian approximation potentials, moment tensor potentials, atomic cluster expansion, data tools, composition representations and generative models connect data-efficient methods, reusable infrastructure and large-scale interatomic potentials."
+      "zh": "材料分支可按晶体性质预测、几何表示、等变原子势、材料基础势和生成设计分层。预测能量、生成稳定候选与实验合成是不同终点，应分别展示。",
+      "en": "Organize materials into property prediction, geometry, equivariant potentials, foundation potentials and generative design. Predicted energies, plausible candidates and experimental synthesis are distinct endpoints."
     },
     {
       "domain": "physics",
-      "zh": "根部扩展至 1998 年神经微分方程求解，并连接稀疏方程识别、守恒结构模型、量子态、电子结构、模拟推断与实验控制；不同验证范围不合并为单一能力等级。",
-      "en": "The roots extend to neural differential-equation solvers in 1998 and connect sparse equation discovery, structured dynamics, quantum states, electronic structure, simulator inference and experimental control. Distinct validation settings are not collapsed into one capability ranking."
+      "zh": "已知方程约束、学习解算子和数据驱动动力学应与定律发现区分。跨网格、跨初值和跨物理机制的泛化不可混为一谈。",
+      "en": "Separate constraints from known equations, learned solution operators and learned dynamics from law discovery. Transfer across grids, initial conditions and physical mechanisms are different claims."
     },
     {
       "domain": "earth",
-      "zh": "新增次网格气候过程、水文洪水、ENSO、降水临近预报、遥感表征与评测数据集，使天气、气候与地球观测的不同时间尺度和目标更清晰。",
-      "en": "New subgrid climate processes, hydrology and floods, ENSO, precipitation nowcasting, remote-sensing representations and evaluation datasets clarify the different timescales and goals of weather, climate and Earth observation."
+      "zh": "从确定性中期天气预报向概率集合和观测到预报流程拓展。中期预报精度、极端事件可靠性、概率校准与长期气候外推应使用不同指标。",
+      "en": "The branch expands from deterministic medium-range forecasts toward probabilistic ensembles and observation-to-forecast workflows. Forecast error, extremes, calibration and climate extrapolation require different assessments."
     },
     {
       "domain": "energy",
-      "zh": "扩展至电池健康估计与数据工具、聚变预测与控制、电力潮流优化以及风场控制；仿真约束、实验反馈与真实设备迁移分开讨论。",
-      "en": "Coverage expands into battery health and data tools, fusion prediction and control, optimal power flow and wind-farm control. Simulation constraints, experimental feedback and transfer to physical equipment are discussed separately."
+      "zh": "能源进展连接早期寿命代理、催化计算基准和真实实验闭环。电池化学体系迁移、催化操作条件和器件级寿命是计算结果之外的重要验证边界。",
+      "en": "Energy links early-lifetime surrogates, catalytic benchmarks and physical laboratory loops. Chemistry transfer, operating conditions and device lifetime remain validation boundaries beyond computation."
     },
     {
       "domain": "math",
-      "zh": "扩展形式证明器与数学库、证明任务环境、自动形式化、工具库增长、自博弈证明和科研数学探索；形式有效性、任务覆盖与独立研究贡献分别评估。",
-      "en": "Formal provers and libraries, proving environments, autoformalization, library growth, self-play proving and research-mathematics exploration are represented. Formal validity, task coverage and independent research contributions require separate assessment."
+      "zh": "数学分支可按“前提选择 → 可交互形式环境 → 合成证明数据 → 分解与强化学习”阅读。几何专用语言和人机协作证明助手是并行路径，不应强制排列为通用能力递增的单一阶梯。形式检查约束的是所给命题的证明有效性，仍须区分非形式命题翻译、基准覆盖、计算预算和研究数学发现。",
+      "en": "The mathematics branch can be read through premise selection, interactive formal environments, synthetic proof data, and decomposition with reinforcement learning. Specialized geometry languages and human–AI proof assistants are parallel trajectories, not a single ladder of general ability. Formal checking validates supplied statements; translation fidelity, benchmark coverage, compute budgets and research-mathematics discovery remain distinct."
     },
     {
       "domain": "agents",
-      "zh": "补充科研环境、机器学习工程与生物研究评测，以及多智能体协作和共享研究档案。基准分数、可追溯记录和真实科学发现具有不同证据边界。",
-      "en": "Added scientific environments, ML-engineering and biomedical evaluation, multi-agent collaboration and shared research archives distinguish benchmark scores, traceable records and real scientific discoveries."
+      "zh": "科研智能体经历了文献检索问答、证据综合、研究构思评审与可执行计算工作流的分化。可追溯报告、共享研究状态和更多测试时计算改善了流程组织，但论文评审、想法评分、局部实验和独立复现属于不同证据层次，不能互相替代。",
+      "en": "Research agents differentiate into literature question answering, evidence synthesis, ideation and review, and executable computational workflows. Traceable reports, shared research state and more test-time compute improve workflow organization. Manuscript reviews, idea ratings, bounded experiments and independent replication remain different evidential levels."
     },
     {
       "domain": "robotics",
-      "zh": "新增语言到技能接口、三维表征、扩散策略、开放视觉语言动作模型及移动双臂操作。它们作为科研执行基础设施展示，不能仅凭通用操作基准宣称自主科学发现。",
-      "en": "Language-to-skill interfaces, 3D representations, diffusion policies, open vision-language-action models and mobile bimanual manipulation are presented as execution infrastructure; general manipulation benchmarks alone do not establish autonomous scientific discovery."
+      "zh": "2004 年机器人科学家和 2015 年 Eve 补足真实实验闭环的早期根部；RT 系列、Open X-Embodiment、Octo、π₀ 与 ALOHA 则说明近年执行和数据基础设施的发展。后者虽可能支持未来自动实验室，但其原始论文没有普遍证明自主科学发现，因此在界面上明确标为通用机器人基础设施。",
+      "en": "The 2004 Robot Scientist and 2015 Eve add early roots of physical experimental loops. RT models, Open X-Embodiment, Octo, π₀ and ALOHA show later progress in execution and data infrastructure. They may support future laboratories, but their papers do not generally establish autonomous scientific discovery and should remain visibly labeled as general robotics infrastructure."
     }
   ],
   "detailedFindings": [
@@ -138,6 +136,41 @@
       "en": "The 2004 Robot Scientist and 2015 Eve add early roots of physical experimental loops. RT models, Open X-Embodiment, Octo, π₀ and ALOHA show later progress in execution and data infrastructure. They may support future laboratories, but their papers do not generally establish autonomous scientific discovery and should remain visibly labeled as general robotics infrastructure."
     },
     {
+      "domain": "math",
+      "zh": "猜想的研究价值可以做盲评。程序搜索的分数还需要注明计算预算和基准上剩余的改进空间。",
+      "en": "Conjectures can be compared through blinded expert review. Program-search scores need a stated budget and tasks with room for improvement."
+    },
+    {
+      "domain": "materials",
+      "zh": "从衍射图谱反推出的结构需要进一步验证。实验反馈也能帮助选择该复测的历史测量。",
+      "en": "Structures inferred from diffraction need further validation. Feedback can also identify older measurements worth repeating."
+    },
+    {
+      "domain": "agents",
+      "zh": "共同起点让不同改进器可以直接比较。预先登记主张并保存每次确认结果，使后续读者能够复查。",
+      "en": "A common starting researcher makes improvers comparable. Registering a claim and retaining every confirmation outcome makes its history auditable."
+    },
+    {
+      "domain": "robotics",
+      "zh": "冻结技能库后在未见任务上测试，可观察过去的修复经验保留了多少。",
+      "en": "Freezing a skill library before testing on unseen tasks isolates what past repairs carry forward."
+    },
+    {
+      "domain": "earth",
+      "zh": "海洋采样模拟显示，预报分歧较大的位置并不总是误差最大的位置；规则覆盖路线在部分温度观测中误差更小。",
+      "en": "In ocean simulations, forecast disagreement did not always identify the largest errors. Systematic coverage gave lower error for some temperature observations."
+    },
+    {
+      "domain": "physics",
+      "zh": "模拟经典力学中的概念和关系可以在实验之间复用，系统用这些关系重新构建了已知定律。",
+      "en": "Concepts recovered in simulated mechanics carried across experiments and helped reconstruct known laws."
+    },
+    {
+      "domain": "chemistry",
+      "zh": "配色的实物对照把每次选择连接到可测量的吸收光谱，报告的迭代节省随目标而变。",
+      "en": "On the physical color testbed, each choice led to a measured spectrum. The iteration savings depended on the target."
+    },
+    {
       "domain": "bio",
       "zh": "分支现覆盖核酸结合与变异预测、单细胞与空间组学、蛋白设计、分子对接以及抗生素实验发现；预测输出、结合姿态与实测活性仍作为不同终点呈现。",
       "en": "The branch now spans nucleic-acid binding and variants, single-cell and spatial omics, protein design, docking and experimentally tested antibiotics. Predictions, binding poses and measured activity remain distinct endpoints."
@@ -185,320 +218,368 @@
   ],
   "sources": [
     {
-      "title": "Improved protein structure prediction using potentials from deep learning",
-      "url": "https://doi.org/10.1038/s41586-019-1923-7"
+      "url": "https://doi.org/10.1038/s41586-019-1923-7",
+      "title": "Improved protein structure prediction using potentials from deep learning"
     },
     {
-      "title": "Highly accurate protein structure prediction with AlphaFold",
-      "url": "https://doi.org/10.1038/s41586-021-03819-2"
+      "url": "https://doi.org/10.1038/s41586-021-03819-2",
+      "title": "Highly accurate protein structure prediction with AlphaFold"
     },
     {
-      "title": "Accurate prediction of protein structures and interactions using a 3-track neural network",
-      "url": "https://doi.org/10.1126/science.abj8754"
+      "url": "https://doi.org/10.1126/science.abj8754",
+      "title": "Accurate prediction of protein structures and interactions using a 3-track neural network"
     },
     {
-      "title": "Robust deep learning-based protein sequence design using ProteinMPNN",
-      "url": "https://doi.org/10.1126/science.add2187"
+      "url": "https://doi.org/10.1126/science.add2187",
+      "title": "Robust deep learning-based protein sequence design using ProteinMPNN"
     },
     {
-      "title": "Evolutionary-scale prediction of atomic-level protein structure with a language model",
-      "url": "https://doi.org/10.1126/science.ade2574"
+      "url": "https://doi.org/10.1126/science.ade2574",
+      "title": "Evolutionary-scale prediction of atomic-level protein structure with a language model"
     },
     {
-      "title": "Large language models generate functional protein sequences across diverse families",
-      "url": "https://doi.org/10.1038/s41587-022-01618-2"
+      "url": "https://doi.org/10.1038/s41587-022-01618-2",
+      "title": "Large language models generate functional protein sequences across diverse families"
     },
     {
-      "title": "Simulating 500 million years of evolution with a language model",
-      "url": "https://doi.org/10.1126/science.ads0018"
+      "url": "https://doi.org/10.1126/science.ads0018",
+      "title": "Simulating 500 million years of evolution with a language model"
     },
     {
-      "title": "Sequence modeling and design from molecular to genome scale with Evo",
-      "url": "https://doi.org/10.1126/science.ado9336"
+      "url": "https://doi.org/10.1126/science.ado9336",
+      "title": "Sequence modeling and design from molecular to genome scale with Evo"
     },
     {
-      "title": "Transfer learning enables predictions in network biology",
-      "url": "https://doi.org/10.1038/s41586-023-06139-9"
+      "url": "https://doi.org/10.1038/s41586-023-06139-9",
+      "title": "Transfer learning enables predictions in network biology"
     },
     {
-      "title": "Large-scale foundation model on single-cell transcriptomics",
-      "url": "https://doi.org/10.1038/s41592-024-02305-7"
+      "url": "https://doi.org/10.1038/s41592-024-02305-7",
+      "title": "Large-scale foundation model on single-cell transcriptomics"
     },
     {
-      "title": "Boltz-2: Towards Accurate and Efficient Binding Affinity Prediction",
-      "url": "https://www.biorxiv.org/content/10.1101/2025.06.14.659707v1"
+      "url": "https://www.biorxiv.org/content/10.1101/2025.06.14.659707v1",
+      "title": "Boltz-2: Towards Accurate and Efficient Binding Affinity Prediction"
     },
     {
-      "title": "OpenFold: retraining AlphaFold2 yields new insights into its learning mechanisms and capacity for generalization",
-      "url": "https://doi.org/10.1038/s41592-024-02272-z"
+      "url": "https://doi.org/10.1038/s41592-024-02272-z",
+      "title": "OpenFold: retraining AlphaFold2 yields new insights into its learning mechanisms and capacity for generalization"
     },
     {
-      "title": "scGen predicts single-cell perturbation responses",
-      "url": "https://doi.org/10.1038/s41592-019-0494-8"
+      "url": "https://doi.org/10.1038/s41592-019-0494-8",
+      "title": "scGen predicts single-cell perturbation responses"
     },
     {
-      "title": "Effective gene expression prediction from sequence by integrating long-range interactions",
-      "url": "https://doi.org/10.1038/s41592-021-01252-x"
+      "url": "https://doi.org/10.1038/s41592-021-01252-x",
+      "title": "Effective gene expression prediction from sequence by integrating long-range interactions"
     },
     {
-      "title": "Convolutional Networks on Graphs for Learning Molecular Fingerprints",
-      "url": "https://proceedings.neurips.cc/paper/2015/hash/f9be311e65d81a9ad8150a60844bb94c-Abstract.html"
+      "url": "https://proceedings.neurips.cc/paper/2015/hash/f9be311e65d81a9ad8150a60844bb94c-Abstract.html",
+      "title": "Convolutional Networks on Graphs for Learning Molecular Fingerprints"
     },
     {
-      "title": "Neural Message Passing for Quantum Chemistry",
-      "url": "https://proceedings.mlr.press/v70/gilmer17a.html"
+      "url": "https://proceedings.mlr.press/v70/gilmer17a.html",
+      "title": "Neural Message Passing for Quantum Chemistry"
     },
     {
-      "title": "MoleculeNet: a benchmark for molecular machine learning",
-      "url": "https://pubs.rsc.org/en/content/articlehtml/2018/sc/c7sc02664a"
+      "url": "https://pubs.rsc.org/en/content/articlehtml/2018/sc/c7sc02664a",
+      "title": "MoleculeNet: a benchmark for molecular machine learning"
     },
     {
-      "title": "Molecular Transformer: A Model for Uncertainty-Calibrated Chemical Reaction Prediction",
-      "url": "https://doi.org/10.1021/acscentsci.9b00576"
+      "url": "https://doi.org/10.1021/acscentsci.9b00576",
+      "title": "Molecular Transformer: A Model for Uncertainty-Calibrated Chemical Reaction Prediction"
     },
     {
-      "title": "Planning chemical syntheses with deep neural networks and symbolic AI",
-      "url": "https://doi.org/10.1038/nature25978"
+      "url": "https://doi.org/10.1038/nature25978",
+      "title": "Planning chemical syntheses with deep neural networks and symbolic AI"
     },
     {
-      "title": "Augmenting large language models with chemistry tools",
-      "url": "https://doi.org/10.1038/s42256-024-00832-8"
+      "url": "https://doi.org/10.1038/s42256-024-00832-8",
+      "title": "Augmenting large language models with chemistry tools"
     },
     {
-      "title": "ChemOS: An orchestration software to democratize autonomous discovery",
-      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0229862"
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0229862",
+      "title": "ChemOS: An orchestration software to democratize autonomous discovery"
     },
     {
-      "title": "Bayesian reaction optimization as a tool for chemical synthesis",
-      "url": "https://doi.org/10.1038/s41586-021-03213-y"
+      "url": "https://doi.org/10.1038/s41586-021-03213-y",
+      "title": "Bayesian reaction optimization as a tool for chemical synthesis"
     },
     {
-      "title": "GuacaMol: Benchmarking Models for de Novo Molecular Design",
-      "url": "https://doi.org/10.1021/acs.jcim.8b00839"
+      "url": "https://doi.org/10.1021/acs.jcim.8b00839",
+      "title": "GuacaMol: Benchmarking Models for de Novo Molecular Design"
     },
     {
-      "title": "Molecular de-novo design through deep reinforcement learning",
-      "url": "https://doi.org/10.1186/s13321-017-0235-x"
+      "url": "https://doi.org/10.1186/s13321-017-0235-x",
+      "title": "Molecular de-novo design through deep reinforcement learning"
     },
     {
-      "title": "GraphAF: a Flow-based Autoregressive Model for Molecular Graph Generation",
-      "url": "https://iclr.cc/virtual_2020/poster_S1esMkHYPr.html"
+      "url": "https://iclr.cc/virtual_2020/poster_S1esMkHYPr.html",
+      "title": "GraphAF: a Flow-based Autoregressive Model for Molecular Graph Generation"
     },
     {
-      "title": "Deep learning enables rapid identification of potent DDR1 kinase inhibitors",
-      "url": "https://doi.org/10.1038/s41587-019-0224-x"
+      "url": "https://doi.org/10.1038/s41587-019-0224-x",
+      "title": "Deep learning enables rapid identification of potent DDR1 kinase inhibitors"
     },
     {
-      "title": "Generalized Neural-Network Representation of High-Dimensional Potential-Energy Surfaces",
-      "url": "https://doi.org/10.1103/PhysRevLett.98.146401"
+      "url": "https://doi.org/10.1103/PhysRevLett.98.146401",
+      "title": "Generalized Neural-Network Representation of High-Dimensional Potential-Energy Surfaces"
     },
     {
-      "title": "SchNet: A continuous-filter convolutional neural network for modeling quantum interactions",
-      "url": "https://papers.nips.cc/paper_files/paper/2017/hash/303ed4c69846ab36c2904d3ba8573050-Abstract.html"
+      "url": "https://papers.nips.cc/paper_files/paper/2017/hash/303ed4c69846ab36c2904d3ba8573050-Abstract.html",
+      "title": "SchNet: A continuous-filter convolutional neural network for modeling quantum interactions"
     },
     {
-      "title": "Crystal Graph Convolutional Neural Networks for an Accurate and Interpretable Prediction of Material Properties",
-      "url": "https://doi.org/10.1103/PhysRevLett.120.145301"
+      "url": "https://doi.org/10.1103/PhysRevLett.120.145301",
+      "title": "Crystal Graph Convolutional Neural Networks for an Accurate and Interpretable Prediction of Material Properties"
     },
     {
-      "title": "Graph Networks as a Universal Machine Learning Framework for Molecules and Crystals",
-      "url": "https://doi.org/10.1021/acs.chemmater.9b01294"
+      "url": "https://doi.org/10.1021/acs.chemmater.9b01294",
+      "title": "Graph Networks as a Universal Machine Learning Framework for Molecules and Crystals"
     },
     {
-      "title": "Atomistic Line Graph Neural Network for improved materials property predictions",
-      "url": "https://www.nature.com/articles/s41524-021-00650-1"
+      "url": "https://www.nature.com/articles/s41524-021-00650-1",
+      "title": "Atomistic Line Graph Neural Network for improved materials property predictions"
     },
     {
-      "title": "E(3)-equivariant graph neural networks for data-efficient and accurate interatomic potentials",
-      "url": "https://www.nature.com/articles/s41467-022-29939-5"
+      "url": "https://www.nature.com/articles/s41467-022-29939-5",
+      "title": "E(3)-equivariant graph neural networks for data-efficient and accurate interatomic potentials"
     },
     {
-      "title": "MACE: Higher Order Equivariant Message Passing Neural Networks for Fast and Accurate Force Fields",
-      "url": "https://papers.neurips.cc/paper_files/paper/2022/hash/4a36c3c51af11ed9f34615b81edb5bbc-Abstract-Conference.html"
+      "url": "https://papers.neurips.cc/paper_files/paper/2022/hash/4a36c3c51af11ed9f34615b81edb5bbc-Abstract-Conference.html",
+      "title": "MACE: Higher Order Equivariant Message Passing Neural Networks for Fast and Accurate Force Fields"
     },
     {
-      "title": "CHGNet as a pretrained universal neural network potential for charge-informed atomistic modelling",
-      "url": "https://www.nature.com/articles/s42256-023-00716-3"
+      "url": "https://www.nature.com/articles/s42256-023-00716-3",
+      "title": "CHGNet as a pretrained universal neural network potential for charge-informed atomistic modelling"
     },
     {
-      "title": "Crystal Structure Prediction by Joint Equivariant Diffusion",
-      "url": "https://papers.nips.cc/paper_files/paper/2023/hash/38b787fc530d0b31825827e2cc306656-Abstract-Conference.html"
+      "url": "https://papers.nips.cc/paper_files/paper/2023/hash/38b787fc530d0b31825827e2cc306656-Abstract-Conference.html",
+      "title": "Crystal Structure Prediction by Joint Equivariant Diffusion"
     },
     {
-      "title": "MatterSim: A Deep Learning Atomistic Model Across Elements, Temperatures and Pressures",
-      "url": "https://arxiv.org/abs/2405.04967"
+      "url": "https://arxiv.org/abs/2405.04967",
+      "title": "MatterSim: A Deep Learning Atomistic Model Across Elements, Temperatures and Pressures"
     },
     {
-      "title": "Deep Potential Molecular Dynamics: A Scalable Model with the Accuracy of Quantum Mechanics",
-      "url": "https://doi.org/10.1103/PhysRevLett.120.143001"
+      "url": "https://doi.org/10.1103/PhysRevLett.120.143001",
+      "title": "Deep Potential Molecular Dynamics: A Scalable Model with the Accuracy of Quantum Mechanics"
     },
     {
-      "title": "Physics-informed neural networks: A deep learning framework for solving forward and inverse problems involving nonlinear partial differential equations",
-      "url": "https://doi.org/10.1016/j.jcp.2018.10.045"
+      "url": "https://doi.org/10.1016/j.jcp.2018.10.045",
+      "title": "Physics-informed neural networks: A deep learning framework for solving forward and inverse problems involving nonlinear partial differential equations"
     },
     {
-      "title": "Fourier Neural Operator for Parametric Partial Differential Equations",
-      "url": "https://arxiv.org/abs/2010.08895"
+      "url": "https://arxiv.org/abs/2010.08895",
+      "title": "Fourier Neural Operator for Parametric Partial Differential Equations"
     },
     {
-      "title": "Learning to Simulate Complex Physics with Graph Networks",
-      "url": "https://proceedings.mlr.press/v119/sanchez-gonzalez20a.html"
+      "url": "https://proceedings.mlr.press/v119/sanchez-gonzalez20a.html",
+      "title": "Learning to Simulate Complex Physics with Graph Networks"
     },
     {
-      "title": "Learning nonlinear operators via DeepONet based on the universal approximation theorem of operators",
-      "url": "https://www.nature.com/articles/s42256-021-00302-5"
+      "url": "https://www.nature.com/articles/s42256-021-00302-5",
+      "title": "Learning nonlinear operators via DeepONet based on the universal approximation theorem of operators"
     },
     {
-      "title": "PDEBench: An Extensive Benchmark for Scientific Machine Learning",
-      "url": "https://papers.nips.cc/paper_files/paper/2022/hash/0a9747136d411fb83f0cf81820d44afb-Abstract-Datasets_and_Benchmarks.html"
+      "url": "https://papers.nips.cc/paper_files/paper/2022/hash/0a9747136d411fb83f0cf81820d44afb-Abstract-Datasets_and_Benchmarks.html",
+      "title": "PDEBench: An Extensive Benchmark for Scientific Machine Learning"
     },
     {
-      "title": "FourCastNet: A Global Data-driven High-resolution Weather Model using Adaptive Fourier Neural Operators",
-      "url": "https://arxiv.org/abs/2202.11214"
+      "url": "https://arxiv.org/abs/2202.11214",
+      "title": "FourCastNet: A Global Data-driven High-resolution Weather Model using Adaptive Fourier Neural Operators"
     },
     {
-      "title": "Earthformer: Exploring Space-Time Transformers for Earth System Forecasting",
-      "url": "https://papers.nips.cc/paper_files/paper/2022/hash/a2affd71d15e8fedffe18d0219f4837a-Abstract-Conference.html"
+      "url": "https://papers.nips.cc/paper_files/paper/2022/hash/a2affd71d15e8fedffe18d0219f4837a-Abstract-Conference.html",
+      "title": "Earthformer: Exploring Space-Time Transformers for Earth System Forecasting"
     },
     {
-      "title": "Accurate medium-range global weather forecasting with 3D neural networks",
-      "url": "https://www.nature.com/articles/s41586-023-06185-3"
+      "url": "https://www.nature.com/articles/s41586-023-06185-3",
+      "title": "Accurate medium-range global weather forecasting with 3D neural networks"
     },
     {
-      "title": "Learning skillful medium-range global weather forecasting",
-      "url": "https://doi.org/10.1126/science.adi2336"
+      "url": "https://doi.org/10.1126/science.adi2336",
+      "title": "Learning skillful medium-range global weather forecasting"
     },
     {
-      "title": "ClimaX: A foundation model for weather and climate",
-      "url": "https://proceedings.mlr.press/v202/nguyen23a.html"
+      "url": "https://proceedings.mlr.press/v202/nguyen23a.html",
+      "title": "ClimaX: A foundation model for weather and climate"
     },
     {
-      "title": "FuXi: a cascade machine learning forecasting system for 15-day global weather forecast",
-      "url": "https://www.nature.com/articles/s41612-023-00512-1"
+      "url": "https://www.nature.com/articles/s41612-023-00512-1",
+      "title": "FuXi: a cascade machine learning forecasting system for 15-day global weather forecast"
     },
     {
-      "title": "Probabilistic weather forecasting with machine learning",
-      "url": "https://doi.org/10.1038/s41586-024-08252-9"
+      "url": "https://doi.org/10.1038/s41586-024-08252-9",
+      "title": "Probabilistic weather forecasting with machine learning"
     },
     {
-      "title": "End-to-end data-driven weather prediction",
-      "url": "https://www.nature.com/articles/s41586-025-08897-0"
+      "url": "https://www.nature.com/articles/s41586-025-08897-0",
+      "title": "End-to-end data-driven weather prediction"
     },
     {
-      "title": "Data-driven prediction of battery cycle life before capacity degradation",
-      "url": "https://www.nature.com/articles/s41560-019-0356-8"
+      "url": "https://www.nature.com/articles/s41560-019-0356-8",
+      "title": "Data-driven prediction of battery cycle life before capacity degradation"
     },
     {
-      "title": "Open Catalyst 2020 (OC20) Dataset and Community Challenges",
-      "url": "https://doi.org/10.1021/acscatal.0c04525"
+      "url": "https://doi.org/10.1021/acscatal.0c04525",
+      "title": "Open Catalyst 2020 (OC20) Dataset and Community Challenges"
     },
     {
-      "title": "The Open Catalyst 2022 (OC22) Dataset and Challenges for Oxide Electrocatalysts",
-      "url": "https://arxiv.org/abs/2206.08917"
+      "url": "https://arxiv.org/abs/2206.08917",
+      "title": "The Open Catalyst 2022 (OC22) Dataset and Challenges for Oxide Electrocatalysts"
     },
     {
-      "title": "Self-driving laboratory for accelerated discovery of thin-film materials",
-      "url": "https://doi.org/10.1126/sciadv.aaz8867"
+      "url": "https://doi.org/10.1126/sciadv.aaz8867",
+      "title": "Self-driving laboratory for accelerated discovery of thin-film materials"
     },
     {
-      "title": "Discovery Learning predicts battery cycle life from minimal experiments",
-      "url": "https://www.nature.com/articles/s41586-025-09951-7"
+      "url": "https://www.nature.com/articles/s41586-025-09951-7",
+      "title": "Discovery Learning predicts battery cycle life from minimal experiments"
     },
     {
-      "title": "DeepMath - Deep Sequence Models for Premise Selection",
-      "url": "https://arxiv.org/abs/1606.04442"
+      "url": "https://arxiv.org/abs/1606.04442",
+      "title": "DeepMath - Deep Sequence Models for Premise Selection"
     },
     {
-      "title": "LeanDojo: Theorem Proving with Retrieval-Augmented Language Models",
-      "url": "https://arxiv.org/abs/2306.15626"
+      "url": "https://arxiv.org/abs/2306.15626",
+      "title": "LeanDojo: Theorem Proving with Retrieval-Augmented Language Models"
     },
     {
-      "title": "DeepSeek-Prover: Advancing Theorem Proving in LLMs through Large-Scale Synthetic Data",
-      "url": "https://arxiv.org/abs/2405.14333"
+      "url": "https://arxiv.org/abs/2405.14333",
+      "title": "DeepSeek-Prover: Advancing Theorem Proving in LLMs through Large-Scale Synthetic Data"
     },
     {
-      "title": "DeepSeek-Prover-V2: Advancing Formal Mathematical Reasoning via Reinforcement Learning for Subgoal Decomposition",
-      "url": "https://arxiv.org/abs/2504.21801"
+      "url": "https://arxiv.org/abs/2504.21801",
+      "title": "DeepSeek-Prover-V2: Advancing Formal Mathematical Reasoning via Reinforcement Learning for Subgoal Decomposition"
     },
     {
-      "title": "Olympiad-level formal mathematical reasoning with reinforcement learning",
-      "url": "https://www.nature.com/articles/s41586-025-09833-y"
+      "url": "https://www.nature.com/articles/s41586-025-09833-y",
+      "title": "Olympiad-level formal mathematical reasoning with reinforcement learning"
     },
     {
-      "title": "Gold-medalist Performance in Solving Olympiad Geometry with AlphaGeometry2",
-      "url": "https://arxiv.org/abs/2502.03544"
+      "url": "https://arxiv.org/abs/2502.03544",
+      "title": "Gold-medalist Performance in Solving Olympiad Geometry with AlphaGeometry2"
     },
     {
-      "title": "Lean Copilot: Large Language Models as Copilots for Theorem Proving in Lean",
-      "url": "https://arxiv.org/abs/2404.12534"
+      "url": "https://arxiv.org/abs/2404.12534",
+      "title": "Lean Copilot: Large Language Models as Copilots for Theorem Proving in Lean"
     },
     {
-      "title": "Towards an AI co-scientist",
-      "url": "https://arxiv.org/abs/2502.18864v1"
+      "url": "https://arxiv.org/abs/2502.18864v1",
+      "title": "Towards an AI co-scientist"
     },
     {
-      "title": "The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search",
-      "url": "https://arxiv.org/abs/2504.08066"
+      "url": "https://arxiv.org/abs/2504.08066",
+      "title": "The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search"
     },
     {
-      "title": "PaperQA: Retrieval-Augmented Generative Agent for Scientific Research",
-      "url": "https://arxiv.org/abs/2312.07559"
+      "url": "https://arxiv.org/abs/2312.07559",
+      "title": "PaperQA: Retrieval-Augmented Generative Agent for Scientific Research"
     },
     {
-      "title": "Language agents achieve superhuman synthesis of scientific knowledge",
-      "url": "https://arxiv.org/abs/2409.13740"
+      "url": "https://arxiv.org/abs/2409.13740",
+      "title": "Language agents achieve superhuman synthesis of scientific knowledge"
     },
     {
-      "title": "Kosmos: An AI Scientist for Autonomous Discovery",
-      "url": "https://arxiv.org/abs/2511.02824"
+      "url": "https://arxiv.org/abs/2511.02824",
+      "title": "Kosmos: An AI Scientist for Autonomous Discovery"
     },
     {
-      "title": "ResearchAgent: Iterative Research Idea Generation over Scientific Literature with Large Language Models",
-      "url": "https://arxiv.org/abs/2404.07738"
+      "url": "https://arxiv.org/abs/2404.07738",
+      "title": "ResearchAgent: Iterative Research Idea Generation over Scientific Literature with Large Language Models"
     },
     {
-      "title": "Agent Laboratory: Using LLM Agents as Research Assistants",
-      "url": "https://arxiv.org/abs/2501.04227"
+      "url": "https://arxiv.org/abs/2501.04227",
+      "title": "Agent Laboratory: Using LLM Agents as Research Assistants"
     },
     {
-      "title": "Functional genomic hypothesis generation and experimentation by a robot scientist",
-      "url": "https://www.nature.com/articles/nature02236"
+      "url": "https://www.nature.com/articles/nature02236",
+      "title": "Functional genomic hypothesis generation and experimentation by a robot scientist"
     },
     {
-      "title": "Cheaper faster drug development validated by the repositioning of drugs against neglected tropical diseases",
-      "url": "https://doi.org/10.1098/rsif.2014.1289"
+      "url": "https://doi.org/10.1098/rsif.2014.1289",
+      "title": "Cheaper faster drug development validated by the repositioning of drugs against neglected tropical diseases"
     },
     {
-      "title": "AutoRT: Embodied Foundation Models for Large Scale Orchestration of Robotic Agents",
-      "url": "https://arxiv.org/abs/2401.12963"
+      "url": "https://arxiv.org/abs/2401.12963",
+      "title": "AutoRT: Embodied Foundation Models for Large Scale Orchestration of Robotic Agents"
     },
     {
-      "title": "RT-1: Robotics Transformer for Real-World Control at Scale",
-      "url": "https://arxiv.org/abs/2212.06817"
+      "url": "https://arxiv.org/abs/2212.06817",
+      "title": "RT-1: Robotics Transformer for Real-World Control at Scale"
     },
     {
-      "title": "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control",
-      "url": "https://arxiv.org/abs/2307.15818"
+      "url": "https://arxiv.org/abs/2307.15818",
+      "title": "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control"
     },
     {
-      "title": "Open X-Embodiment: Robotic Learning Datasets and RT-X Models",
-      "url": "https://arxiv.org/abs/2310.08864"
+      "url": "https://arxiv.org/abs/2310.08864",
+      "title": "Open X-Embodiment: Robotic Learning Datasets and RT-X Models"
     },
     {
-      "title": "Octo: An Open-Source Generalist Robot Policy",
-      "url": "https://arxiv.org/abs/2405.12213"
+      "url": "https://arxiv.org/abs/2405.12213",
+      "title": "Octo: An Open-Source Generalist Robot Policy"
     },
     {
-      "title": "π₀: A Vision-Language-Action Flow Model for General Robot Control",
-      "url": "https://arxiv.org/abs/2410.24164v1"
+      "url": "https://arxiv.org/abs/2410.24164v1",
+      "title": "π₀: A Vision-Language-Action Flow Model for General Robot Control"
     },
     {
-      "title": "Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware",
-      "url": "https://arxiv.org/abs/2304.13705"
+      "url": "https://arxiv.org/abs/2304.13705",
+      "title": "Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware"
     },
     {
-      "title": "Full paper: review protocol and limitations",
-      "url": "https://arxiv.org/html/2504.08066"
+      "url": "https://arxiv.org/html/2504.08066",
+      "title": "The AI Scientist-v2: full paper, review protocol and limitations"
+    },
+    {
+      "title": "The Economics of LLM-Driven Program Search: What Model, Method, and Budget Achieve",
+      "url": "https://arxiv.org/abs/2612.04951v1"
+    },
+    {
+      "title": "EvidenceTree: An Auditable Confirmation Harness for Adaptive Scientific Agents",
+      "url": "https://arxiv.org/abs/2612.02770v1"
+    },
+    {
+      "title": "Physics-Guided Crystal Structure Elucidation from Powder X-Ray Diffraction with Universal Machine-Learning Interatomic Potentials",
+      "url": "https://arxiv.org/abs/2611.23760v1"
+    },
+    {
+      "title": "Guiding AI Agents to Generate Conjectures by Encoding How Theorems Build on One Another",
+      "url": "https://arxiv.org/abs/2611.19108v1"
+    },
+    {
+      "title": "SPARC: Evidence-guided adaptive model composition for materials discovery",
+      "url": "https://arxiv.org/abs/2611.19050v2"
+    },
+    {
+      "title": "Recursive self-improvement of AI research agents",
+      "url": "https://arxiv.org/abs/2609.26457v1"
+    },
+    {
+      "title": "ASPIRE: Agentic /Skills Discovery for Robotics",
+      "url": "https://arxiv.org/abs/2607.00272v2"
+    },
+    {
+      "title": "Organon: From Evolutionary Search to Recursive Self-Improving Agents for Scientific Discovery",
+      "url": "https://arxiv.org/abs/2610.33046v1"
+    },
+    {
+      "title": "Closed-Loop Adaptive Sampling on a Generative Ocean Model",
+      "url": "https://arxiv.org/abs/2611.05776v1"
+    },
+    {
+      "title": "AI-Newton: A concept-driven physical law discovery system without prior physical knowledge",
+      "url": "https://doi.org/10.1103/dvvc-4rsr"
+    },
+    {
+      "title": "First public preprint (2025)",
+      "url": "https://arxiv.org/abs/2504.01538v1"
+    },
+    {
+      "title": "A Physical Testbed for Self-Driving Laboratories: Comparing Bayesian and Agentic Optimization in a Minimal Closed-Loop Color Formulation Task",
+      "url": "https://arxiv.org/abs/2611.11690v1"
     },
     {
       "title": "Improved protein structure prediction using potentials from deep learning",
@@ -1652,25 +1733,34 @@
           "work": "AlphaProof",
           "zh": "核对全文的 IMO 评估协议：专家人工形式化，三个已解代数/数论题分别使用约 2–3 天测试时强化学习；训练和推理预算均需与结果一起解释。",
           "en": "Full-paper IMO protocol checked: expert formalization and roughly 2–3 days of test-time reinforcement learning for each solved algebra/number-theory problem. Training and inference budgets must be interpreted alongside results.",
-          "sourceRef": "turn2848983view0"
+          "sourceUrls": [
+            "https://www.nature.com/articles/s41586-025-09833-y"
+          ]
         },
         {
           "work": "The AI Scientist-v2",
           "zh": "核对全文而非宣传标题：三篇中一篇达到工作坊接收门槛，按预定协议在发表前撤稿；人类负责从系统想法中选择初始研究方向。",
           "en": "Full text checked rather than relying on the title: one of three submissions met a workshop threshold, was withdrawn before publication under the agreed protocol, and humans selected initial directions from system-generated ideas.",
-          "sourceRef": "turn2848983view3"
+          "sourceUrls": [
+            "https://arxiv.org/html/2504.08066"
+          ]
         },
         {
           "work": "Kosmos",
           "zh": "保留跨步骤研究状态与证据溯源贡献，但不把协作者估计的数月研究时间宣称为受控实验中的确定加速倍数。",
           "en": "Retains contributions in cross-step research state and provenance, without presenting collaborators’ month-scale time estimates as measured controlled speedups.",
-          "sourceRef": "turn8497976view1"
+          "sourceUrls": [
+            "https://arxiv.org/abs/2511.02824"
+          ]
         },
         {
           "work": "AI co-scientist / π₀",
           "zh": "分别打开并固定 2025 和 2024 的首发版本，后续 2026 修订日期不被用作新工作节点或倒推能力。",
           "en": "Opened and pinned the 2025 and 2024 first versions respectively; later 2026 revision dates are neither new-work nodes nor backdated capability evidence.",
-          "sourceRef": "turn2327187view1"
+          "sourceUrls": [
+            "https://arxiv.org/abs/2502.18864v1",
+            "https://arxiv.org/abs/2410.24164v1"
+          ]
         }
       ]
     },
@@ -2577,83 +2667,231 @@
           "url": "https://arxiv.org/abs/2504.16054"
         }
       ]
+    },
+    {
+      "batch": "2026-12",
+      "checkedAt": "2026-12-07",
+      "scope": "Eleven papers across seven primary branches. Five appear in the revised survey and six extend its coverage.",
+      "queries": [
+        "November 2026 automated scientific discovery mathematics conjecture evolution",
+        "November 2026 materials discovery adaptive experiments and powder diffraction",
+        "December 2026 program search compute budgets and scientific agent confirmation",
+        "November 2026 adaptive ocean sampling generative ocean models regional reanalyses",
+        "November 2026 concept-driven law discovery and physical laboratory testbeds",
+        "Organon AHC026 evolutionary search trajectory"
+      ],
+      "selectionRationale": "Compare what is measured, what persists and which later decision uses it. Add recent studies of conjecture choice, structure assignment, adaptive measurement and matched-budget evaluation.",
+      "surveyCitedNodeIds": [
+        "aspire",
+        "aide-squared",
+        "theorem-evolution-graph",
+        "organon",
+        "ocean-adaptive-sampling"
+      ],
+      "findings": [
+        {
+          "domain": "math",
+          "zh": "猜想的研究价值可以做盲评。程序搜索的分数还需要注明计算预算和基准上剩余的改进空间。",
+          "en": "Conjectures can be compared through blinded expert review. Program-search scores need a stated budget and tasks with room for improvement."
+        },
+        {
+          "domain": "materials",
+          "zh": "从衍射图谱反推出的结构需要进一步验证。实验反馈也能帮助选择该复测的历史测量。",
+          "en": "Structures inferred from diffraction need further validation. Feedback can also identify older measurements worth repeating."
+        },
+        {
+          "domain": "agents",
+          "zh": "共同起点让不同改进器可以直接比较。预先登记主张并保存每次确认结果，使后续读者能够复查。",
+          "en": "A common starting researcher makes improvers comparable. Registering a claim and retaining every confirmation outcome makes its history auditable."
+        },
+        {
+          "domain": "robotics",
+          "zh": "冻结技能库后在未见任务上测试，可观察过去的修复经验保留了多少。",
+          "en": "Freezing a skill library before testing on unseen tasks isolates what past repairs carry forward."
+        },
+        {
+          "domain": "earth",
+          "zh": "海洋采样模拟显示，预报分歧较大的位置并不总是误差最大的位置；规则覆盖路线在部分温度观测中误差更小。",
+          "en": "In ocean simulations, forecast disagreement did not always identify the largest errors. Systematic coverage gave lower error for some temperature observations."
+        },
+        {
+          "domain": "physics",
+          "zh": "模拟经典力学中的概念和关系可以在实验之间复用，系统用这些关系重新构建了已知定律。",
+          "en": "Concepts recovered in simulated mechanics carried across experiments and helped reconstruct known laws."
+        },
+        {
+          "domain": "chemistry",
+          "zh": "配色的实物对照把每次选择连接到可测量的吸收光谱，报告的迭代节省随目标而变。",
+          "en": "On the physical color testbed, each choice led to a measured spectrum. The iteration savings depended on the target."
+        }
+      ],
+      "sources": [
+        {
+          "title": "The Economics of LLM-Driven Program Search: What Model, Method, and Budget Achieve",
+          "url": "https://arxiv.org/abs/2612.04951v1"
+        },
+        {
+          "title": "EvidenceTree: An Auditable Confirmation Harness for Adaptive Scientific Agents",
+          "url": "https://arxiv.org/abs/2612.02770v1"
+        },
+        {
+          "title": "Physics-Guided Crystal Structure Elucidation from Powder X-Ray Diffraction with Universal Machine-Learning Interatomic Potentials",
+          "url": "https://arxiv.org/abs/2611.23760v1"
+        },
+        {
+          "title": "Guiding AI Agents to Generate Conjectures by Encoding How Theorems Build on One Another",
+          "url": "https://arxiv.org/abs/2611.19108v1"
+        },
+        {
+          "title": "SPARC: Evidence-guided adaptive model composition for materials discovery",
+          "url": "https://arxiv.org/abs/2611.19050v2"
+        },
+        {
+          "title": "Recursive self-improvement of AI research agents",
+          "url": "https://arxiv.org/abs/2609.26457v1"
+        },
+        {
+          "title": "ASPIRE: Agentic /Skills Discovery for Robotics",
+          "url": "https://arxiv.org/abs/2607.00272v2"
+        },
+        {
+          "title": "Organon: From Evolutionary Search to Recursive Self-Improving Agents for Scientific Discovery",
+          "url": "https://arxiv.org/abs/2610.33046v1"
+        },
+        {
+          "title": "Closed-Loop Adaptive Sampling on a Generative Ocean Model",
+          "url": "https://arxiv.org/abs/2611.05776v1"
+        },
+        {
+          "title": "AI-Newton: A concept-driven physical law discovery system without prior physical knowledge",
+          "url": "https://doi.org/10.1103/dvvc-4rsr"
+        },
+        {
+          "title": "First public preprint (2025)",
+          "url": "https://arxiv.org/abs/2504.01538v1"
+        },
+        {
+          "title": "A Physical Testbed for Self-Driving Laboratories: Comparing Bayesian and Agentic Optimization in a Minimal Closed-Loop Color Formulation Task",
+          "url": "https://arxiv.org/abs/2611.11690v1"
+        }
+      ]
     }
   ],
-  "scorePolicy": {
-    "en": "Baseline scores are retained. New editorial tiers 1 / 2 / 3 map to representativeness and method scores 2 / 3 / 5; evidence-discussion relevance is held at 3. The displayed aggregate uses 50% / 30% / 20%. Scores are editorial judgments, not citations, evidence strength or measured impact.",
-    "zh": "保留既有评分。新增编辑层级 1 / 2 / 3 映射为代表性与方法价值 2 / 3 / 5，证据讨论相关性固定为 3；显示值按 50% / 30% / 20% 加权。评分是编辑判断，不是引用量、证据强度或实测影响力。"
-  },
-  "deduplication": {
-    "policy": "Preserve baseline IDs. Merge matching original-paper identifiers, normalized titles and confirmed same-work metadata. Do not merge distinct model generations or preprint versions solely because of a shared short name.",
-    "mergedRecords": [
-      {
-        "incomingId": "proteinmpnn2022",
-        "preservedId": "proteinmpnn"
+  "importedEditions": [
+    {
+      "date": "2026-11-13",
+      "sourceArchive": "ai4science-atlas-main.zip",
+      "sourceVersion": "ARBOR 3",
+      "importedAt": "2026-12-07",
+      "nodeCount": 134,
+      "relationshipCount": 59,
+      "batchIds": [
+        "bio-chem",
+        "physics-math",
+        "earth-energy",
+        "materials-agents"
+      ],
+      "sourceScope": {
+        "surveyNodes": 83,
+        "researchAdditions": 181,
+        "totalNodes": 264,
+        "baselineNodes": 130,
+        "newNodes": 134,
+        "baselineSurveyNodes": 52,
+        "domains": 9,
+        "coverage": "1998–2026",
+        "exhaustive": false,
+        "domainCounts": {
+          "bio": 43,
+          "chemistry": 37,
+          "materials": 31,
+          "energy": 23,
+          "earth": 28,
+          "math": 27,
+          "physics": 30,
+          "robotics": 24,
+          "agents": 21
+        },
+        "relationships": 103,
+        "baselineRelationships": 44
       },
-      {
-        "incomingId": "progen2023",
-        "preservedId": "progen"
+      "scorePolicy": {
+        "en": "Baseline scores are retained. New editorial tiers 1 / 2 / 3 map to representativeness and method scores 2 / 3 / 5; evidence-discussion relevance is held at 3. The displayed aggregate uses 50% / 30% / 20%. Scores are editorial judgments, not citations, evidence strength or measured impact.",
+        "zh": "保留既有评分。新增编辑层级 1 / 2 / 3 映射为代表性与方法价值 2 / 3 / 5，证据讨论相关性固定为 3；显示值按 50% / 30% / 20% 加权。评分是编辑判断，不是引用量、证据强度或实测影响力。"
       },
-      {
-        "incomingId": "esmfold2023",
-        "preservedId": "esmfold"
+      "deduplication": {
+        "policy": "Preserve baseline IDs. Merge matching original-paper identifiers, normalized titles and confirmed same-work metadata. Do not merge distinct model generations or preprint versions solely because of a shared short name.",
+        "mergedRecords": [
+          {
+            "incomingId": "proteinmpnn2022",
+            "preservedId": "proteinmpnn"
+          },
+          {
+            "incomingId": "progen2023",
+            "preservedId": "progen"
+          },
+          {
+            "incomingId": "esmfold2023",
+            "preservedId": "esmfold"
+          },
+          {
+            "incomingId": "rosettafold2021",
+            "preservedId": "rosettafold"
+          },
+          {
+            "incomingId": "alphafold2020",
+            "preservedId": "alphafold1"
+          },
+          {
+            "incomingId": "geneformer2023",
+            "preservedId": "geneformer"
+          },
+          {
+            "incomingId": "scfoundation2024",
+            "preservedId": "scfoundation"
+          },
+          {
+            "incomingId": "evo2024",
+            "preservedId": "evo1"
+          },
+          {
+            "incomingId": "neuralfingerprints2015",
+            "preservedId": "neural-fingerprints"
+          },
+          {
+            "incomingId": "mpnn2017",
+            "preservedId": "mpnn"
+          },
+          {
+            "incomingId": "schnet2017",
+            "preservedId": "schnet"
+          },
+          {
+            "incomingId": "moleculenet2018",
+            "preservedId": "moleculenet"
+          },
+          {
+            "incomingId": "moleculartransformer2019",
+            "preservedId": "molecular-transformer"
+          },
+          {
+            "incomingId": "segler2018",
+            "preservedId": "neural-retrosynthesis"
+          },
+          {
+            "incomingId": "graphaf2020",
+            "preservedId": "graphaf"
+          },
+          {
+            "incomingId": "energyexp_seo2024",
+            "preservedId": "seo2024tearing"
+          }
+        ]
       },
-      {
-        "incomingId": "rosettafold2021",
-        "preservedId": "rosettafold"
-      },
-      {
-        "incomingId": "alphafold2020",
-        "preservedId": "alphafold1"
-      },
-      {
-        "incomingId": "geneformer2023",
-        "preservedId": "geneformer"
-      },
-      {
-        "incomingId": "scfoundation2024",
-        "preservedId": "scfoundation"
-      },
-      {
-        "incomingId": "evo2024",
-        "preservedId": "evo1"
-      },
-      {
-        "incomingId": "neuralfingerprints2015",
-        "preservedId": "neural-fingerprints"
-      },
-      {
-        "incomingId": "mpnn2017",
-        "preservedId": "mpnn"
-      },
-      {
-        "incomingId": "schnet2017",
-        "preservedId": "schnet"
-      },
-      {
-        "incomingId": "moleculenet2018",
-        "preservedId": "moleculenet"
-      },
-      {
-        "incomingId": "moleculartransformer2019",
-        "preservedId": "molecular-transformer"
-      },
-      {
-        "incomingId": "segler2018",
-        "preservedId": "neural-retrosynthesis"
-      },
-      {
-        "incomingId": "graphaf2020",
-        "preservedId": "graphaf"
-      },
-      {
-        "incomingId": "energyexp_seo2024",
-        "preservedId": "seo2024tearing"
+      "provenancePolicy": {
+        "en": "The baseline 52 survey records retain their page locators. New manuscript-derived works cite the supplied source file, section and BibTeX key. External additions cite primary URLs and the date checked. Older baseline checks keep their historical dates unless rechecked in this expansion.",
+        "zh": "既有 52 项原综述记录保留页码定位。新增原稿记录注明来源文件、章节与 BibTeX 键；外部补充注明一手链接及核查日期。既有外部记录保留历史核查日期，除非本次重新核查。"
       }
-    ]
-  },
-  "provenancePolicy": {
-    "en": "The baseline 52 survey records retain their page locators. New manuscript-derived works cite the supplied source file, section and BibTeX key. External additions cite primary URLs and the date checked. Older baseline checks keep their historical dates unless rechecked in this expansion.",
-    "zh": "既有 52 项原综述记录保留页码定位。新增原稿记录注明来源文件、章节与 BibTeX 键；外部补充注明一手链接及核查日期。既有外部记录保留历史核查日期，除非本次重新核查。"
-  }
+    }
+  ]
 }

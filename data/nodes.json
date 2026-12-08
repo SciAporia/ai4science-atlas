@@ -162,7 +162,7 @@
       "reference": "Roohani et al., 2025",
       "origin": "survey"
     },
-    "url": "",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/4252dc94531833029000f85dc5fac792-Abstract-Conference.html",
     "scores": {
       "representativeness": 5,
       "method": 4,
@@ -237,7 +237,7 @@
       "reference": "Jin et al., 2025a",
       "origin": "survey"
     },
-    "url": "",
+    "url": "https://arxiv.org/abs/2507.02004v1",
     "scores": {
       "representativeness": 5,
       "method": 4,
@@ -275,7 +275,7 @@
       "reference": "Xue et al., 2026",
       "origin": "survey"
     },
-    "url": "",
+    "url": "https://arxiv.org/abs/2609.17523v1",
     "scores": {
       "representativeness": 5,
       "method": 4,
@@ -498,7 +498,7 @@
       "reference": "Ahmad et al., 2022",
       "origin": "survey"
     },
-    "url": "",
+    "url": "https://arxiv.org/abs/2209.01712v1",
     "scores": {
       "representativeness": 3,
       "method": 4,
@@ -535,7 +535,7 @@
       "reference": "Zhou et al., 2023",
       "origin": "survey"
     },
-    "url": "",
+    "url": "https://iclr.cc/virtual/2023/poster/11617",
     "scores": {
       "representativeness": 4,
       "method": 4,
@@ -688,7 +688,7 @@
       "reference": "Zhang et al., 2026c",
       "origin": "survey"
     },
-    "url": "",
+    "url": "https://arxiv.org/abs/2610.39714v2",
     "scores": {
       "representativeness": 5,
       "method": 4,
@@ -1021,7 +1021,7 @@
       "reference": "Das et al., 2024",
       "origin": "survey"
     },
-    "url": "",
+    "url": "https://proceedings.mlr.press/v235/das24c.html",
     "scores": {
       "representativeness": 3,
       "method": 4,
@@ -1058,7 +1058,7 @@
       "reference": "Fan et al., 2025",
       "origin": "survey"
     },
-    "url": "",
+    "url": "https://arxiv.org/abs/2509.06311v1",
     "scores": {
       "representativeness": 3,
       "method": 3,
@@ -1572,7 +1572,7 @@
       "reference": "Bousmalis et al., 2023",
       "origin": "survey"
     },
-    "url": "",
+    "url": "https://arxiv.org/abs/2306.11706v2",
     "scores": {
       "representativeness": 4,
       "method": 4,
@@ -1610,7 +1610,7 @@
       "reference": "Ma et al., 2024a",
       "origin": "survey"
     },
-    "url": "",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/70c26937fbf3d4600b69a129031b66ec-Abstract-Conference.html",
     "scores": {
       "representativeness": 5,
       "method": 5,
@@ -1648,7 +1648,7 @@
       "reference": "Ma et al., 2024b",
       "origin": "survey"
     },
-    "url": "",
+    "url": "https://arxiv.org/abs/2406.01967v1",
     "scores": {
       "representativeness": 4,
       "method": 4,
@@ -1686,7 +1686,7 @@
       "reference": "Xiao et al., 2026",
       "origin": "survey"
     },
-    "url": "",
+    "url": "https://arxiv.org/abs/2606.19980v2",
     "scores": {
       "representativeness": 4,
       "method": 4,
@@ -1760,7 +1760,7 @@
       "reference": "Wang et al., 2023",
       "origin": "survey"
     },
-    "url": "",
+    "url": "https://arxiv.org/abs/2305.16291v2",
     "scores": {
       "representativeness": 4,
       "method": 4,
@@ -1796,7 +1796,7 @@
       "reference": "Lu et al., 2024",
       "origin": "survey"
     },
-    "url": "",
+    "url": "https://arxiv.org/abs/2408.06292v1",
     "scores": {
       "representativeness": 5,
       "method": 4,
@@ -1834,7 +1834,7 @@
       "reference": "Zelikman et al., 2024",
       "origin": "survey"
     },
-    "url": "",
+    "url": "https://arxiv.org/abs/2310.02304v3",
     "scores": {
       "representativeness": 4,
       "method": 5,
@@ -1870,7 +1870,7 @@
       "reference": "Zhang et al., 2025b",
       "origin": "survey"
     },
-    "url": "",
+    "url": "https://arxiv.org/abs/2505.22954v3",
     "scores": {
       "representativeness": 5,
       "method": 5,
@@ -1908,7 +1908,7 @@
       "reference": "Novikov et al., 2025",
       "origin": "survey"
     },
-    "url": "",
+    "url": "https://arxiv.org/abs/2506.13131v1",
     "scores": {
       "representativeness": 5,
       "method": 5,
@@ -5576,6 +5576,537 @@
     ],
     "subfield": "通用机器人基础设施",
     "subfieldEn": "General robotics infrastructure"
+  },
+  {
+    "id": "search-economics",
+    "short": "Program Search Economics",
+    "title": "The Economics of LLM-Driven Program Search: What Model, Method, and Budget Achieve",
+    "authors": "Tuyen (Harry) Tran and Raffay Hamid",
+    "year": 2026,
+    "domain": "math",
+    "secondaryDomains": [
+      "agents"
+    ],
+    "type": "基准",
+    "summary": "在同一环境中比较七种程序搜索方法。以尝试次数计费与以计算成本计费时，方法排名发生了变化。",
+    "summaryEn": "Seven program-search methods ran in a shared environment. Their rankings changed when the budget counted computation instead of attempts.",
+    "retained": "每条搜索链保留已评分的候选程序，可从表现较好的程序继续修改。",
+    "retainedEn": "Each chain keeps scored programs that can serve as parents for subsequent edits.",
+    "caveat": "20 个任务中有 10 个接近饱和。多随机种子的比较集中在六个任务上，结论取决于成本单位与模型。",
+    "caveatEn": "Ten of the 20 tasks showed saturation. Multi-seed comparisons covered six tasks, and rankings depended on the model and cost unit.",
+    "source": {
+      "origin": "research",
+      "reference": "arXiv:2612.04951v1",
+      "checkedAt": "2026-12-07",
+      "publicationType": "preprint",
+      "firstPostedAt": "2026-12-03",
+      "versionAt": "2026-12-03",
+      "yearNote": "预印本首发于 2026-12-03。",
+      "yearNoteEn": "First posted 2026-12-03.",
+      "sources": [
+        {
+          "title": "The Economics of LLM-Driven Program Search: What Model, Method, and Budget Achieve",
+          "url": "https://arxiv.org/abs/2612.04951v1"
+        }
+      ]
+    },
+    "url": "https://arxiv.org/abs/2612.04951v1",
+    "scores": {
+      "representativeness": 4,
+      "method": 4,
+      "evidence": 5
+    },
+    "scoreReason": "给演化搜索补入等成本对照，说明预算口径如何影响方法比较。",
+    "scoreReasonEn": "Cost-matched controls show how the choice of budget changes a comparison among search methods.",
+    "keywords": [
+      "budget",
+      "evolutionary search",
+      "预算",
+      "对照"
+    ]
+  },
+  {
+    "id": "evidence-tree",
+    "short": "EvidenceTree",
+    "title": "EvidenceTree: An Auditable Confirmation Harness for Adaptive Scientific Agents",
+    "authors": "Pierre-Luc Bacon, Vincent Taboga and Jean-Maxime Larouche",
+    "year": 2026,
+    "domain": "agents",
+    "secondaryDomains": [],
+    "type": "方法",
+    "summary": "先登记待检验的主张，再开放留出结果。研究者在 Iris 超参数搜索中用 150 组配对试验追踪错误确认。",
+    "summaryEn": "The system registers a claim before revealing held-out results. The authors tracked false confirmations across 150 matched hyperparameter-search episodes on Iris.",
+    "retained": "保存检验方案、误差预算和历次结果，读者可以重放确认过程。",
+    "retainedEn": "A ledger retains test plans, error allocations and outcomes so that the confirmation history can be replayed.",
+    "caveat": "该实验中未出现错误确认，但检验功效较低。结论依赖检验假设和留出数据的独立性。",
+    "caveatEn": "The study observed no false confirmations in this experiment. Power was low, and validity depends on the test assumptions and protected outcomes.",
+    "source": {
+      "origin": "research",
+      "reference": "arXiv:2612.02770v1",
+      "checkedAt": "2026-12-07",
+      "publicationType": "preprint",
+      "firstPostedAt": "2026-12-01",
+      "versionAt": "2026-12-01",
+      "yearNote": "预印本首发于 2026-12-01。",
+      "yearNoteEn": "First posted 2026-12-01.",
+      "sources": [
+        {
+          "title": "EvidenceTree: An Auditable Confirmation Harness for Adaptive Scientific Agents",
+          "url": "https://arxiv.org/abs/2612.02770v1"
+        }
+      ]
+    },
+    "url": "https://arxiv.org/abs/2612.02770v1",
+    "scores": {
+      "representativeness": 4,
+      "method": 4,
+      "evidence": 5
+    },
+    "scoreReason": "为反复试验中的选择偏差提供了有对照的案例。",
+    "scoreReasonEn": "The comparison makes selection effects in repeated testing measurable.",
+    "keywords": [
+      "confirmation",
+      "e-values",
+      "evidence",
+      "确认",
+      "评估"
+    ]
+  },
+  {
+    "id": "xcape",
+    "short": "XCAPE",
+    "title": "Physics-Guided Crystal Structure Elucidation from Powder X-Ray Diffraction with Universal Machine-Learning Interatomic Potentials",
+    "authors": "Yunsung Lim, Seungwoo Hwang and Seungwu Han",
+    "year": 2026,
+    "domain": "materials",
+    "secondaryDomains": [
+      "physics"
+    ],
+    "type": "方法",
+    "summary": "用粉末衍射和原子间势共同筛选晶体结构。模拟图谱上找回 77 个已知结构中的 71 个，实验图谱上找回全部 12 个参考结构。",
+    "summaryEn": "Diffraction patterns and a learned interatomic potential guide structure search. The method recovered 71 of 77 references from simulated patterns and all 12 references from experimental patterns.",
+    "retained": "保留与测量相符的候选原子坐标，以及其衍射拟合度与能量估计。",
+    "retainedEn": "Candidate coordinates are retained with diffraction fit and energy estimates.",
+    "caveat": "另外提出的 12 项新结构指认仍需实验检验。仅有峰位和相对强度的数据缺少全谱精修所需的信息。",
+    "caveatEn": "The 12 additional proposed assignments await experimental validation. Peak lists alone lack the full profile needed for Rietveld refinement.",
+    "source": {
+      "origin": "research",
+      "reference": "arXiv:2611.23760v1",
+      "checkedAt": "2026-12-07",
+      "publicationType": "preprint",
+      "firstPostedAt": "2026-11-18",
+      "versionAt": "2026-11-18",
+      "yearNote": "预印本首发于 2026-11-18。",
+      "yearNoteEn": "First posted 2026-11-18.",
+      "sources": [
+        {
+          "title": "Physics-Guided Crystal Structure Elucidation from Powder X-Ray Diffraction with Universal Machine-Learning Interatomic Potentials",
+          "url": "https://arxiv.org/abs/2611.23760v1"
+        }
+      ]
+    },
+    "url": "https://arxiv.org/abs/2611.23760v1",
+    "scores": {
+      "representativeness": 4,
+      "method": 4,
+      "evidence": 4
+    },
+    "scoreReason": "给结构生成分支补上了用实际衍射数据约束反问题的实例。",
+    "scoreReasonEn": "The study anchors the structure branch in an inverse problem constrained by measurements.",
+    "keywords": [
+      "diffraction",
+      "crystal",
+      "structure",
+      "晶体",
+      "衍射"
+    ]
+  },
+  {
+    "id": "theorem-evolution-graph",
+    "short": "Theorem Evolution Graph",
+    "title": "Guiding AI Agents to Generate Conjectures by Encoding How Theorems Build on One Another",
+    "authors": "Hita Kambhamettu, Daniel Krashen and Lyle Ungar",
+    "year": 2026,
+    "domain": "math",
+    "secondaryDomains": [
+      "agents"
+    ],
+    "type": "方法",
+    "summary": "从种子论文的引文追踪定理的假设和结论如何改变，再据此提出猜想。一位参与盲评的数学家在 12 次选择中有 8 次更喜欢图引导的猜想。",
+    "summaryEn": "The search traces changes in theorem hypotheses and conclusions across papers, then proposes conjectures. A mathematician preferred the graph-guided proposal in eight of 12 blinded comparisons.",
+    "retained": "本轮从文献整理出的定理及其关系，供后续提出猜想时查阅。",
+    "retainedEn": "The search builds a graph of theorems and their relationships for use when drafting a conjecture.",
+    "caveat": "专家评估的是猜想是否值得追问。其真伪和最终数学价值仍需证明、反例与后续研究。",
+    "caveatEn": "The expert rated which conjecture was worth pursuing. Truth and lasting significance remain questions for proof, counterexample and follow-up.",
+    "source": {
+      "origin": "research",
+      "reference": "arXiv:2611.19108v1",
+      "checkedAt": "2026-12-07",
+      "publicationType": "preprint",
+      "firstPostedAt": "2026-11-14",
+      "versionAt": "2026-11-14",
+      "yearNote": "预印本首发于 2026-11-14。",
+      "yearNoteEn": "First posted 2026-11-14.",
+      "sources": [
+        {
+          "title": "Guiding AI Agents to Generate Conjectures by Encoding How Theorems Build on One Another",
+          "url": "https://arxiv.org/abs/2611.19108v1"
+        }
+      ],
+      "currentSurveyPage": 45
+    },
+    "url": "https://arxiv.org/abs/2611.19108v1",
+    "scores": {
+      "representativeness": 4,
+      "method": 4,
+      "evidence": 4
+    },
+    "scoreReason": "补足从选择数学问题到证明命题之间的证据差异。",
+    "scoreReasonEn": "The study provides a measured example of selecting a mathematical question before attempting its proof.",
+    "keywords": [
+      "conjecture",
+      "theorem graph",
+      "猜想",
+      "定理"
+    ]
+  },
+  {
+    "id": "sparc",
+    "short": "SPARC",
+    "title": "SPARC: Evidence-guided adaptive model composition for materials discovery",
+    "authors": "Sissi Feng et al.",
+    "year": 2026,
+    "domain": "materials",
+    "secondaryDomains": [
+      "energy"
+    ],
+    "type": "闭环系统",
+    "summary": "用留折预测调整各模型对下一次实验的影响，并独立选出值得复测的历史测量。碱性析氧实验中，后续选取的 11 次实验有 8 次过电位低于 300 mV。",
+    "summaryEn": "Out-of-fold predictions change how much each model influences the next experiment. In an alkaline oxygen-evolution campaign, eight of 11 selected experiments fell below 300 mV overpotential.",
+    "retained": "历次测量和各模型在留出观测上的预测记录，用于更新组合权重。",
+    "retainedEn": "Past measurements and predictions on held-out observations inform the next set of model weights.",
+    "caveat": "125 次初始实验和 11 次后续选点发生在不同阶段。归因于选点规则的增益仍需同期等预算对照。",
+    "caveatEn": "The 125 initial runs and 11 subsequent selections came from different stages. Isolating a benefit from the selection rule would require a concurrent, budget-matched comparison.",
+    "source": {
+      "origin": "research",
+      "reference": "arXiv:2611.19050v2",
+      "checkedAt": "2026-12-07",
+      "publicationType": "preprint",
+      "firstPostedAt": "2026-11-14",
+      "versionAt": "2026-11-20",
+      "yearNote": "预印本首发于 2026-11-14。 本条采用 2026-11-20 修订版。",
+      "yearNoteEn": "First posted 2026-11-14. Reviewed version revised 2026-11-20.",
+      "sources": [
+        {
+          "title": "SPARC: Evidence-guided adaptive model composition for materials discovery",
+          "url": "https://arxiv.org/abs/2611.19050v2"
+        }
+      ]
+    },
+    "url": "https://arxiv.org/abs/2611.19050v2",
+    "scores": {
+      "representativeness": 4,
+      "method": 4,
+      "evidence": 4
+    },
+    "scoreReason": "同时展示了实验选择和复测决策中反馈的两种用途。",
+    "scoreReasonEn": "Shows how the same campaign can guide both new measurements and the choice of measurements to repeat.",
+    "keywords": [
+      "closed loop",
+      "retest",
+      "electrocatalysis",
+      "闭环",
+      "复测"
+    ]
+  },
+  {
+    "id": "aide-squared",
+    "short": "AIDE²",
+    "title": "Recursive self-improvement of AI research agents",
+    "authors": "Dhruv Srikanth et al.",
+    "year": 2026,
+    "domain": "agents",
+    "secondaryDomains": [],
+    "type": "智能体",
+    "summary": "让研究智能体改写自身代码，并比较新旧版本在共同起点上改进同一研究程序的能力。",
+    "summaryEn": "A research agent edits its own code. A separate experiment compares an evolved agent and a human-engineered agent as improvers of the same starting researcher.",
+    "retained": "被选中的研究智能体代码，包括调整后的搜索策略与记忆管理。",
+    "retainedEn": "Accepted agent code carries revised search strategies and memory management into later rounds.",
+    "caveat": "共同起点试验每组只有三个随机种子。两组终点均值接近，作者认为改进器孰优仍无定论。",
+    "caveatEn": "With three seeds per arm, the common-start test reached similar mean endpoints. The authors judged the comparison of improvers inconclusive.",
+    "source": {
+      "origin": "research",
+      "reference": "arXiv:2609.26457v1",
+      "checkedAt": "2026-12-07",
+      "publicationType": "preprint",
+      "firstPostedAt": "2026-09-22",
+      "versionAt": "2026-09-22",
+      "yearNote": "预印本首发于 2026-09-22。",
+      "yearNoteEn": "First posted 2026-09-22.",
+      "sources": [
+        {
+          "title": "Recursive self-improvement of AI research agents",
+          "url": "https://arxiv.org/abs/2609.26457v1"
+        }
+      ],
+      "currentSurveyPage": 65
+    },
+    "url": "https://arxiv.org/abs/2609.26457v1",
+    "scores": {
+      "representativeness": 5,
+      "method": 5,
+      "evidence": 5
+    },
+    "scoreReason": "共同起点试验直接对应综述中“改进器是否更好”的问题。",
+    "scoreReasonEn": "The common-start experiment directly tests the survey’s distinction between a stronger researcher and a stronger improver.",
+    "keywords": [
+      "ignition test",
+      "research agent",
+      "共同起点",
+      "改进器"
+    ]
+  },
+  {
+    "id": "aspire",
+    "short": "ASPIRE",
+    "title": "ASPIRE: Agentic /Skills Discovery for Robotics",
+    "authors": "Runyu Lu et al.",
+    "year": 2026,
+    "domain": "robotics",
+    "secondaryDomains": [
+      "agents"
+    ],
+    "type": "智能体",
+    "summary": "将机器人程序的修复经验存入技能库。测试时冻结技能库，使用 90 个来源任务的经验后，未见任务的平均成功率从空库的 4.7% 升到 30.5%。",
+    "summaryEn": "The agent records validated repairs in a skill library. On held-out LIBERO-Pro Long tasks, a frozen library from 90 source tasks raised mean success from 4.7% with an empty library to 30.5%.",
+    "retained": "通过执行检查的程序修复说明，后续任务可检索并使用。",
+    "retainedEn": "Later tasks can retrieve repair instructions that passed execution checks during collection.",
+    "caveat": "这些比例来自仿真中的程序测试。要估计技能库构建过程本身的波动，需要独立重建多套库。",
+    "caveatEn": "The percentages describe program evaluations in simulation. Variation in the library-building process would require independently rebuilding libraries.",
+    "source": {
+      "origin": "research",
+      "reference": "arXiv:2607.00272v2",
+      "checkedAt": "2026-12-07",
+      "publicationType": "preprint",
+      "firstPostedAt": "2026-06-30",
+      "versionAt": "2026-10-20",
+      "yearNote": "预印本首发于 2026-06-30。 本条采用 2026-10-20 修订版。",
+      "yearNoteEn": "First posted 2026-06-30. Reviewed version revised 2026-10-20.",
+      "sources": [
+        {
+          "title": "ASPIRE: Agentic /Skills Discovery for Robotics",
+          "url": "https://arxiv.org/abs/2607.00272v2"
+        }
+      ],
+      "currentSurveyPage": 61
+    },
+    "url": "https://arxiv.org/abs/2607.00272v2",
+    "scores": {
+      "representativeness": 4,
+      "method": 4,
+      "evidence": 5
+    },
+    "scoreReason": "冻结技能库且禁止测试时调试，使跨任务保留的贡献可见。",
+    "scoreReasonEn": "A frozen library and a no-debugging transfer test expose what the agent retains across tasks.",
+    "keywords": [
+      "skill library",
+      "robot learning",
+      "transfer",
+      "技能库",
+      "迁移"
+    ]
+  },
+  {
+    "id": "organon",
+    "short": "Organon",
+    "title": "Organon: From Evolutionary Search to Recursive Self-Improving Agents for Scientific Discovery",
+    "authors": "Cheikh Ahmed, Zhiyu Zhang, Kun Mao, Yong Zhang and Zirui Zhou",
+    "year": 2026,
+    "domain": "agents",
+    "secondaryDomains": [
+      "math"
+    ],
+    "type": "智能体",
+    "summary": "在 AHC026 算法竞赛任务上，系统分析了历次候选程序的表现，随后调整父代选择规则，并在同一次搜索中实际使用了新规则。",
+    "summaryEn": "In the AHC026 algorithm-design task, the agent examined the performance of candidate programs, changed its rule for choosing parents and used that rule in later attempts within the same search.",
+    "retained": "候选程序、运行记录以及已经启用的搜索和选择规则。",
+    "retainedEn": "Candidate programs, run histories and the search and selection rules put into use.",
+    "caveat": "多种修改同时发生。这条运行轨迹能定位规则何时开始起作用，但缺少单独关闭该修改的对照。",
+    "caveatEn": "Several revisions were active together. The run log dates the rule change, while its individual contribution remains unmeasured.",
+    "source": {
+      "origin": "research",
+      "reference": "arXiv:2610.33046v1",
+      "checkedAt": "2026-12-07",
+      "publicationType": "preprint",
+      "firstPostedAt": "2026-10-17",
+      "versionAt": "2026-10-17",
+      "sources": [
+        {
+          "title": "Organon: From Evolutionary Search to Recursive Self-Improving Agents for Scientific Discovery",
+          "url": "https://arxiv.org/abs/2610.33046v1"
+        }
+      ],
+      "currentSurveyPage": 65
+    },
+    "url": "https://arxiv.org/abs/2610.33046v1",
+    "scores": {
+      "representativeness": 4,
+      "method": 4,
+      "evidence": 5
+    },
+    "scoreReason": "运行日志给出了从观察到修改、再到实际使用的记录。",
+    "scoreReasonEn": "The log traces a change from an observation to a revision and then to its use.",
+    "keywords": [
+      "search policy",
+      "evolutionary search",
+      "recursive origin",
+      "搜索规则",
+      "递归来源"
+    ]
+  },
+  {
+    "id": "ocean-adaptive-sampling",
+    "short": "Adaptive ocean sampling",
+    "title": "Closed-Loop Adaptive Sampling on a Generative Ocean Model",
+    "authors": "Shayesteh Hafezi and Alan Papalia",
+    "year": 2026,
+    "domain": "earth",
+    "secondaryDomains": [
+      "robotics"
+    ],
+    "type": "闭环系统",
+    "summary": "在两个海区的再分析数据上模拟观测。系统用预报集合的分散程度选下一批测点，再把采样值同化进海洋状态估计。",
+    "summaryEn": "In simulations based on reanalyses of two ocean regions, ensemble spread guides sampling. Each new measurement then updates the estimated ocean state.",
+    "retained": "经观测更新的海洋状态影响下一批预报和测点。",
+    "retainedEn": "The updated ocean state carries into the next round of forecasts and sampling decisions.",
+    "caveat": "在加利福尼亚洋流区的温度试验中，20 艘和 50 艘模拟艇采用规则覆盖路线时平均误差更小。预报分歧小的区域也可能有大误差。",
+    "caveatEn": "For California Current temperature with 20 and 50 simulated vehicles, a regular coverage route had the lowest mean error. Forecasts could agree in regions where they were wrong.",
+    "source": {
+      "origin": "research",
+      "reference": "arXiv:2611.05776v1",
+      "checkedAt": "2026-12-07",
+      "publicationType": "preprint",
+      "firstPostedAt": "2026-11-04",
+      "versionAt": "2026-11-04",
+      "sources": [
+        {
+          "title": "Closed-Loop Adaptive Sampling on a Generative Ocean Model",
+          "url": "https://arxiv.org/abs/2611.05776v1"
+        }
+      ],
+      "currentSurveyPage": 40
+    },
+    "url": "https://arxiv.org/abs/2611.05776v1",
+    "scores": {
+      "representativeness": 4,
+      "method": 4,
+      "evidence": 5
+    },
+    "scoreReason": "同一评估包含自适应监测有利和失利的条件。",
+    "scoreReasonEn": "The comparison identifies conditions in which adaptive observations help and conditions in which coverage wins.",
+    "keywords": [
+      "ocean reanalysis",
+      "ensemble spread",
+      "adaptive sampling",
+      "海洋观测",
+      "集合预报"
+    ]
+  },
+  {
+    "id": "ai-newton",
+    "short": "AI-Newton",
+    "title": "AI-Newton: A concept-driven physical law discovery system without prior physical knowledge",
+    "authors": "You-Le Fang, Dong-Shan Jian, Xiang Li and Yan-Qing Ma",
+    "year": 2026,
+    "domain": "physics",
+    "secondaryDomains": [],
+    "type": "方法",
+    "summary": "在 46 种模拟力学实验中整理可复用的物理概念，用更多实验检验并扩展候选关系。系统由此重新得到牛顿第二定律、能量守恒等已知规律。",
+    "summaryEn": "Across 46 simulated mechanics experiments, the system formed reusable concepts and extended candidate relations to additional settings. It recovered known laws including Newton’s second law and energy conservation.",
+    "retained": "理论库保存已建立的概念和关系，后续搜索可直接调用。",
+    "retainedEn": "A theory base keeps concepts and relations available to subsequent searches.",
+    "caveat": "结论来自受控的经典力学模拟。跨实验复用概念的演示，尚未检验搜索程序本身的改进。",
+    "caveatEn": "The demonstration uses controlled classical-mechanics simulations. It tests reuse across experiments and leaves improvement of the search procedure untested.",
+    "source": {
+      "origin": "research",
+      "reference": "Phys. Rev. Research 8, 043129 (2026)",
+      "checkedAt": "2026-12-07",
+      "publicationType": "journal",
+      "firstPostedAt": "2025-04-02",
+      "versionAt": "2026-11-04",
+      "sources": [
+        {
+          "title": "AI-Newton: A concept-driven physical law discovery system without prior physical knowledge",
+          "url": "https://doi.org/10.1103/dvvc-4rsr"
+        },
+        {
+          "title": "First public preprint (2025)",
+          "url": "https://arxiv.org/abs/2504.01538v1"
+        }
+      ]
+    },
+    "url": "https://doi.org/10.1103/dvvc-4rsr",
+    "scores": {
+      "representativeness": 4,
+      "method": 4,
+      "evidence": 4
+    },
+    "scoreReason": "用跨实验重复出现的关系检验物理概念能否复用。",
+    "scoreReasonEn": "Recurring relations across experiments provide a test of concept reuse.",
+    "keywords": [
+      "concept discovery",
+      "classical mechanics",
+      "symbolic regression",
+      "物理概念",
+      "经典力学"
+    ]
+  },
+  {
+    "id": "color-formulation-testbed",
+    "short": "Color formulation testbed",
+    "title": "A Physical Testbed for Self-Driving Laboratories: Comparing Bayesian and Agentic Optimization in a Minimal Closed-Loop Color Formulation Task",
+    "authors": "Tony Qin, Ziheng Wu, Maximilian Schommer, Roya Amini-Naieni and Aldair Gongora",
+    "year": 2026,
+    "domain": "chemistry",
+    "secondaryDomains": [
+      "robotics"
+    ],
+    "type": "基准",
+    "summary": "在同一台真实设备上，比较两种优化器用多少次配色实验能达到目标吸收光谱。团队完成了六轮独立实验，各含 48 次配制与测量。",
+    "summaryEn": "Two optimizers used the same physical apparatus to match target absorbance spectra. The team ran six independent campaigns, each with 48 rounds of formulation and measurement.",
+    "retained": "当轮得到的配方与光谱进入实验历史，用来选择下一次配比。",
+    "retainedEn": "Each measured spectrum and its formulation enter the history used to choose the next mixture.",
+    "caveat": "报告的迭代节省取决于颜色目标。这些简单混合实验没有测试优化器能否在新化学反应上继续提高效率。",
+    "caveatEn": "Iteration savings varied by target spectrum. These mixing experiments leave transfer to new chemical reactions untested.",
+    "source": {
+      "origin": "research",
+      "reference": "arXiv:2611.11690v1",
+      "checkedAt": "2026-12-07",
+      "publicationType": "preprint",
+      "firstPostedAt": "2026-11-08",
+      "versionAt": "2026-11-08",
+      "sources": [
+        {
+          "title": "A Physical Testbed for Self-Driving Laboratories: Comparing Bayesian and Agentic Optimization in a Minimal Closed-Loop Color Formulation Task",
+          "url": "https://arxiv.org/abs/2611.11690v1"
+        }
+      ]
+    },
+    "url": "https://arxiv.org/abs/2611.11690v1",
+    "scores": {
+      "representativeness": 4,
+      "method": 4,
+      "evidence": 4
+    },
+    "scoreReason": "共用设备的实物对照使选点规则可以在同类测量中比较。",
+    "scoreReasonEn": "A shared physical apparatus lets the two selection rules face the same kind of measurement.",
+    "keywords": [
+      "color matching",
+      "absorbance",
+      "physical benchmark",
+      "吸光度",
+      "配色实验"
+    ]
   },
   {
     "id": "deepbind2015",

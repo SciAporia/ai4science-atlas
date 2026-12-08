@@ -9,7 +9,7 @@
   },
   "scripts": {
     "dev": "vite",
-    "check": "node tests/validate-atlas.mjs && tsc --noEmit",
+    "check": "node tests/validate-atlas.mjs && node tests/validate-growth.mjs && tsc --noEmit",
     "build": "npm run check && vite build",
     "preview": "vite preview"
   },
