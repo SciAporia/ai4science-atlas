@@ -68,7 +68,10 @@ for (const n of nodes) {
  if (n.source.manuscriptLocators) n.source.manuscriptLocators.forEach(item => locator(item, n.id));
  if (n.source.sources) for (const src of n.source.sources) assert(https(src.url) && text(src.title), n.id + ': invalid primary source');
  assert(https(n.url), n.id + ': missing primary paper URL');
- if (n.source.currentSurveyPage !== undefined) assert(Number.isInteger(n.source.currentSurveyPage) && n.source.currentSurveyPage >= 1, n.id + ': invalid current manuscript page');
+ if (n.source.currentSurveyPage !== undefined || n.source.currentSurveySection !== undefined) {
+  assert(Number.isInteger(n.source.currentSurveyPage) && n.source.currentSurveyPage >= 1, n.id + ': invalid current manuscript page');
+  assert(/^\d+(\.\d+)*$/.test(n.source.currentSurveySection), n.id + ': invalid current manuscript section');
+ }
  for (const date of [n.source.firstPostedAt, n.source.versionAt].filter(Boolean)) assert(validDate(date), n.id + ': invalid citation version date');
  if (n.source.firstPostedAt && n.source.versionAt) assert(n.source.firstPostedAt <= n.source.versionAt, n.id + ': cited version precedes posting');
  if (n.source.yearNote) assert(text(n.source.yearNoteEn), n.id + ': missing English publication-year note');

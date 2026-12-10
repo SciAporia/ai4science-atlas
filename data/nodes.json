@@ -273,7 +273,9 @@
       "section": "5.3",
       "page": 20,
       "reference": "Xue et al., 2026",
-      "origin": "survey"
+      "origin": "survey",
+      "currentSurveySection": "4.8",
+      "currentSurveyPage": 19
     },
     "url": "https://arxiv.org/abs/2609.17523v1",
     "scores": {
@@ -461,7 +463,9 @@
       "section": "6.2",
       "page": 21,
       "reference": "Burger et al., 2020",
-      "origin": "survey"
+      "origin": "survey",
+      "currentSurveySection": "5.2",
+      "currentSurveyPage": 22
     },
     "url": "https://doi.org/10.1038/s41586-020-2442-2",
     "scores": {
@@ -795,7 +799,9 @@
       "section": "7.2",
       "page": 25,
       "reference": "Merchant et al., 2023",
-      "origin": "survey"
+      "origin": "survey",
+      "currentSurveySection": "6.2",
+      "currentSurveyPage": 27
     },
     "url": "https://doi.org/10.1038/s41586-023-06735-9",
     "scores": {
@@ -5753,7 +5759,8 @@
           "url": "https://arxiv.org/abs/2611.19108v1"
         }
       ],
-      "currentSurveyPage": 45
+      "currentSurveyPage": 45,
+      "currentSurveySection": "9.3"
     },
     "url": "https://arxiv.org/abs/2611.19108v1",
     "scores": {
@@ -5849,7 +5856,8 @@
           "url": "https://arxiv.org/abs/2609.26457v1"
         }
       ],
-      "currentSurveyPage": 65
+      "currentSurveyPage": 65,
+      "currentSurveySection": "12.1.1"
     },
     "url": "https://arxiv.org/abs/2609.26457v1",
     "scores": {
@@ -5898,7 +5906,8 @@
           "url": "https://arxiv.org/abs/2607.00272v2"
         }
       ],
-      "currentSurveyPage": 61
+      "currentSurveyPage": 61,
+      "currentSurveySection": "11.5"
     },
     "url": "https://arxiv.org/abs/2607.00272v2",
     "scores": {
@@ -5946,7 +5955,8 @@
           "url": "https://arxiv.org/abs/2610.33046v1"
         }
       ],
-      "currentSurveyPage": 65
+      "currentSurveyPage": 65,
+      "currentSurveySection": "12.1.1"
     },
     "url": "https://arxiv.org/abs/2610.33046v1",
     "scores": {
@@ -5994,7 +6004,8 @@
           "url": "https://arxiv.org/abs/2611.05776v1"
         }
       ],
-      "currentSurveyPage": 40
+      "currentSurveyPage": 41,
+      "currentSurveySection": "8.2"
     },
     "url": "https://arxiv.org/abs/2611.05776v1",
     "scores": {

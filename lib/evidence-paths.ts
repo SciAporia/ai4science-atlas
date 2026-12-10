@@ -49,7 +49,7 @@ export const evidencePaths: EvidencePath[] = [
         nodeId: "alphaproof",
         kind: "test",
         section: "9.2",
-        page: 44,
+        page: 45,
         reading: wording(
           "Lean checked proofs of three non-geometry Olympiad problems. Human formalization connected each original question to the statement being proved.",
           "Lean 核验了三道奥赛非几何题的证明。题目的人工形式化决定了机器实际证明的是哪条命题。",
@@ -59,7 +59,7 @@ export const evidencePaths: EvidencePath[] = [
         nodeId: "mattergen",
         kind: "test",
         section: "6.2",
-        page: 27,
+        page: 28,
         reading: wording(
           "Indentations on one synthesized pellet gave a maximum inferred bulk modulus of 169 GPa. Independent preparations would test whether the result repeats across samples.",
           "研究者在一块合成样片上做压痕测试，推得的体积模量最高为 169 GPa。跨样品重复性仍需独立制样检验。",
@@ -69,7 +69,7 @@ export const evidencePaths: EvidencePath[] = [
         nodeId: "aurora",
         kind: "test",
         section: "8.2",
-        page: 39,
+        page: 40,
         reading: wording(
           "Air-quality forecasts were scored against CAMS analyses. Those analyses define the reference behind the reported forecast skill.",
           "空气质量预报以 CAMS 的分析数据为参照评分，因此这里的准确性取决于预报与该参照的一致程度。",
@@ -89,13 +89,13 @@ export const evidencePaths: EvidencePath[] = [
       "沿着一条测量记录找到它影响的决策。要估计这条反馈的贡献，可以改变输入的信息，观察同一程序会怎样选择。",
     ),
     section: "2.1",
-    page: 8,
+    page: 7,
     cases: [
       {
         nodeId: "adaptive-auv",
         kind: "trace",
         section: "8.2",
-        page: 39,
+        page: 40,
         reading: wording(
           "Onboard salinity readings updated a coastal field estimate. A fixed criterion used that estimate to select the next waypoint.",
           "艇载盐度读数更新了对海区盐度分布的估计，预先设定的准则再据此选择下一个航点。",
@@ -151,7 +151,7 @@ export const evidencePaths: EvidencePath[] = [
         nodeId: "melvin",
         kind: "test",
         section: "10.4",
-        page: 53,
+        page: 54,
         reading: wording(
           "Optical arrangements found in earlier searches became building blocks for later simulated designs. The measured benefit concerns search in that simulator.",
           "早期搜索找到的光学结构被保存为可复用元件，加快了后续模拟设计。这里检验的是模拟器中的搜索收益。",

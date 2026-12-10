@@ -85,7 +85,7 @@ export default function ResearchNotes({ lang, surveyUrl, onPaper, onDomain, onMe
             })}</ul>
           </div>
         </details>)}</div>
-        <a className="notes-text-link" href={surveyUrl+'#page=8'} target="_blank" rel="noreferrer">{zh ? '阅读综述表 1' : 'Read Table 1 in the survey'}<ArrowUpRight size={14} aria-hidden="true" /></a>
+        <a className="notes-text-link" href={surveyUrl+'#page=9'} target="_blank" rel="noreferrer">{zh ? '阅读综述表 1' : 'Read Table 1 in the survey'}<ArrowUpRight size={14} aria-hidden="true" /></a>
       </section>
     </div>
     <details className="field-notes"><summary><span>{zh ? '分支札记' : 'Notes by branch'}</span><ChevronDown size={17} aria-hidden="true" /></summary>
